@@ -1,0 +1,1694 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7efdf"><title>大卫 · 从羊圈到王城</title>
+<style>*{box-sizing:border-box}
+:root{--paper:#faf3e4;--ink:#242329;--sienna:#8a3922;--dim:#705b46;--edge:#ba9d72;--serif:'Songti SC','STSong','Noto Serif CJK SC','Source Han Serif SC','SimSun',serif;--sans:'PingFang SC','Microsoft YaHei',sans-serif}
+html,body{margin:0;background:var(--paper);font-family:var(--serif);color:var(--ink);-webkit-text-size-adjust:100%;overscroll-behavior:none}
+body:after{content:'';position:fixed;inset:0;opacity:.062;pointer-events:none;z-index:2;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' width='160' height='160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.77' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23000' filter='url(%23grain)' opacity='.96' d='M0 0h160v160H0z'/%3E%3C/svg%3E")}
+button{cursor:pointer;color:inherit;background:none;border:0;padding:0;font:inherit;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .18s,color .18s,transform .18s;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:active{transform:scale(.977)}button:focus-visible{outline:3px solid #cd733a;outline-offset:3px}
+svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;flex:none}
+main{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;background:var(--paper);color:var(--ink);overflow:hidden}
+.night{--paper:#151d25;--ink:#fff0cf;--sienna:#f3bd7e;--dim:#dabf9e;--edge:#8c7559}
+.painting{position:absolute;inset:0;overflow:hidden;z-index:-1;background:var(--paper)}
+.painting img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;animation:wash .7s ease-out}
+@keyframes wash{from{opacity:.36}to{opacity:1}}
+@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+header{display:flex;align-items:center;justify-content:space-between;position:absolute;left:0;right:0;top:0;z-index:2;padding:max(15px,env(safe-area-inset-top)) 5vw 0;pointer-events:none}
+header button{pointer-events:auto}
+.round{border-radius:50%;width:43px;height:43px;flex-shrink:0}
+.tools{display:flex;gap:9px}
+.reading .round{background:color-mix(in srgb,var(--paper) 89%,transparent);box-shadow:0 1px 9px #1815140d;backdrop-filter:blur(6px)}
+.book{width:auto;padding:0 15px;border-radius:23px;font-size:14px;letter-spacing:1px;font-weight:600}
+.book svg{width:18px}
+.home{min-height:540px;height:100vh;height:100svh}
+.home.day{--paper:#f7ebd6;--ink:#242329}
+.home .painting{bottom:9%}
+.home .painting img{object-position:51% 57%}
+.home .painting:after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,var(--paper),transparent 39%,transparent 72%,var(--paper) 100%)}
+.coverContent{position:absolute;inset:0;text-align:center;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:clamp(48px,8svh,125px) 20px max(3.3vh,env(safe-area-inset-bottom));animation:appear .85s ease-out}
+.kicker,.chapter,.english,.small,.location,footer,.gloss,small,.credit{font-family:var(--sans)}
+.kicker{font-size:12px;letter-spacing:.46em;display:flex;align-items:center;gap:12px;justify-content:center;color:var(--sienna)}
+.kicker i,.orn:before,.orn:after{width:34px;height:1px;background:linear-gradient(90deg,transparent,currentColor)}
+.kicker i:last-child,.orn:after{transform:rotate(180deg)}
+h1{font-family:'STKaiti','Kaiti SC',var(--serif);font-size:clamp(62px,min(21vw,10.6svh),120px);line-height:1.18;letter-spacing:.135em;text-indent:.135em;margin:1.4svh 0 .9svh;font-weight:800}
+.english{font:normal clamp(13px,1.8svh,20px) 'Baskerville',Georgia,serif;letter-spacing:.45em;text-indent:.45em;color:var(--sienna)}
+.launch{width:min(78vw,326px);display:flex;flex-direction:column;align-items:center;gap:4px}
+.chapter{font-size:14px;letter-spacing:.24em;text-indent:.24em;margin-bottom:11px;color:var(--ink);font-weight:500;text-shadow:0 1px 6px var(--paper)}
+.start,.solo{background:#252e34;color:#fff4da}
+.start{min-height:55px;width:100%;font-weight:600;font-size:18px;letter-spacing:.28em;position:relative;clip-path:polygon(0 7px,7px 0,calc(100% - 7px) 0,100% 7px,100% calc(100% - 7px),calc(100% - 7px) 100%,7px 100%,0 calc(100% - 7px))}
+.start:after{content:'';position:absolute;inset:4px;border:1px solid #f0c89366;pointer-events:none}
+.start svg{position:absolute;right:8%;color:#d7b775;width:25px}
+.small{font-size:13px;letter-spacing:1.4px;min-height:40px;color:var(--dim)}
+.small svg{width:16px}
+.restart+.switch{margin-top:-7px}
+.launch:has(.restart) .chapter{display:none}
+.reading{display:flex;flex-direction:column}
+.reading .painting{position:relative;flex:1 0 clamp(225px,38svh,680px);margin-bottom:-36px;min-height:220px}
+.reading .painting img{position:absolute;object-position:center 39%}
+.reading .painting.brother img{object-position:center 22%}
+.reading .painting.oil img{object-position:center 31%}
+.reading .painting.samuel img{object-position:center 34%}
+.reading .painting:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 72%,var(--paper) 100%)}
+.leaf{position:relative;padding:0 clamp(22px,6.8vw,48px) max(10px,env(safe-area-inset-bottom))}
+article{max-width:540px;margin:auto;animation:appear .46s ease}
+.location{display:flex;gap:10px;align-items:center;height:43px;font-size:13px;font-weight:500;letter-spacing:.1em;color:var(--sienna)}
+.location i{width:18px;height:1px;background:var(--edge)}
+.stamp{font:15px var(--serif);color:#fff3da;background:#953d29;outline:1px solid #953d29;border:1px solid var(--paper);padding:2px 4px;transform:rotate(-3deg);border-radius:2px}
+.gloss{font-size:12px;letter-spacing:0;margin-left:auto;gap:5px;min-height:42px;color:var(--dim);max-width:46%;text-align:left}
+.gloss svg{width:15px}
+h2,p,blockquote{margin:0}
+article h2{font-size:clamp(25px,3.35svh,34px);letter-spacing:.05em;font-weight:700;line-height:1.4;margin:7px 0 13px;text-wrap:balance}
+p,blockquote{font-size:clamp(17px,2.13svh,21px);line-height:1.76;letter-spacing:.035em;text-wrap:pretty}
+blockquote{margin-top:14px;padding-left:15px;border-left:2px solid var(--edge);color:var(--sienna);font-weight:600}
+cite{white-space:nowrap;font-size:14px;font-style:normal;display:inline-block;margin-left:6px;font-weight:400}
+.ask{color:var(--sienna);font-weight:600;margin-top:10px}
+.choices{margin:clamp(18px,3svh,32px) 0 5px;display:grid;gap:10px}
+.pick{min-height:53px;justify-content:space-between;text-align:left;font-size:16px;padding:12px 17px;width:100%;border:1px solid var(--edge);border-radius:3px;font-weight:600;line-height:1.48}
+.pick svg{width:17px;color:var(--sienna)}
+.pick.solo{border-color:transparent;letter-spacing:.055em}
+.solo svg{width:23px;color:#e6c68c}
+.night .solo,.night .start{background:#f7e2bb;color:#222830}
+.night .solo svg,.night .start svg{color:#7d3f25}
+.night .start:after{border-color:#5938215e}
+footer{color:var(--dim);display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;letter-spacing:.05em}
+.rewind{min-height:42px;font-size:13px}
+.rewind svg{width:16px}
+.tag{color:var(--sienna)}
+.scripture{text-align:center;margin:7px 0 25px}
+.scripture h2{font-weight:500;line-height:1.6;letter-spacing:.12em;color:var(--ink);white-space:pre-line}
+.orn{display:flex;justify-content:center;gap:8px;align-items:center;color:#af7840}
+.orn:before,.orn:after{content:'';width:51px}
+.orn i{width:7px;height:7px;background:currentColor;transform:rotate(45deg)}
+small{font-size:12px;letter-spacing:.13em;color:var(--sienna);display:block;font-weight:400}
+dialog{background:var(--paper);color:var(--ink);width:min(90vw,480px);max-height:84svh;padding:0;border:1px solid var(--edge);border-radius:5px;box-shadow:0 20px 100px #19110a38}
+dialog[open]{animation:appear .24s ease}
+dialog::backdrop{background:#111b22a3;backdrop-filter:blur(5px)}
+.sheetbar{display:flex;align-items:center;justify-content:space-between;padding:16px 15px 10px 24px;position:sticky;top:0;background:var(--paper);border-bottom:1px solid #dfcfb6}
+.sheetbar h2{font-size:22px;letter-spacing:.05em}
+.sheetbody{padding:18px 24px 26px}
+.sheetbody p,.sheetbody blockquote{margin-bottom:18px;font-size:17px}
+.sheetbody .credit{font-size:13px;color:#6a5943;margin:18px 0}
+.sheetbody .pick{justify-content:center;margin-top:14px}
+.sheetbody small{margin:0 0 12px}
+.list{width:100%;justify-content:space-between;text-align:left;padding:14px 0;font-size:17px;border-bottom:1px solid #ded1bb}
+.list svg{width:17px}
+.list small{margin:5px 0 0}
+@media(hover:hover){.pick:not(.solo):hover,.round:hover,.list:hover{background:#bc93532b}.small:hover,.rewind:hover,.gloss:hover{color:var(--sienna);text-decoration:underline}.start:hover,.solo:hover{background:#863b28;color:white}}
+@media(max-width:370px),(max-height:740px){
+ .leaf{padding-inline:20px}.location{font-size:12px;gap:6px}article h2{margin:3px 0 8px}p,blockquote{font-size:16px;line-height:1.6}
+ .choices{margin-top:15px;gap:8px}.pick{font-size:15px;min-height:47px;padding:10px 14px}.reading .painting{flex-basis:34svh;margin-bottom:-26px}
+ .start{min-height:49px}.coverContent{padding-bottom:10px}.chapter{margin-bottom:6px}
+}
+@media(min-width:760px) and (min-aspect-ratio:1/1),(min-width:1000px),(orientation:landscape) and (max-height:540px){
+ header{padding:clamp(15px,4vh,50px) 4vw 0}
+ .home{min-height:470px}
+ .home .painting{inset:0 0 0 36%}
+ .home .painting img{object-position:50% 70%}
+ .home .painting:after{background:linear-gradient(to right,var(--paper),transparent 39%)}
+ .coverContent{width:46%;justify-content:center;padding:40px 0;gap:clamp(48px,11svh,118px)}
+ .brand{margin-top:6vh}.kicker{font-size:14px}
+ h1{font-size:clamp(76px,9vw,148px);margin:20px 0 12px}
+ .english{font-size:20px}
+ .launch{width:min(31vw,310px)}
+ .reading{display:grid;grid-template-columns:49% 51%;align-items:center}
+ .reading .painting{position:absolute;inset:0 48% 0 0;margin:0}
+ .reading .painting:after{background:linear-gradient(90deg,transparent 78%,var(--paper))}
+ .leaf{grid-column:2;padding:104px 7vw 54px 4vw}
+ .reading .round{background:var(--paper);box-shadow:none}
+ .location{font-size:14px}.gloss{font-size:14px}
+ article h2{margin:18px 0 24px;font-size:clamp(30px,3vw,46px)}p,blockquote{font-size:clamp(18px,1.4vw,23px);line-height:1.9}
+ .choices{margin-top:34px;gap:13px}.pick{font-size:17px;min-height:57px;padding-inline:22px}
+ footer{margin-top:10px}
+ .scripture{margin:22px 0 36px}
+}
+@media(orientation:landscape) and (max-height:540px){
+ .home{min-height:340px}.coverContent{gap:20px;padding:0}.brand{margin:0}h1{font-size:55px;margin:7px 0}.english,.kicker{font-size:12px}
+ .start{font-size:16px;min-height:44px}.small{min-height:35px}.leaf{padding:64px 4vw 15px 3vw}
+ .reading .painting{position:fixed}
+ .pick{min-height:43px;font-size:15px}.choices{margin-top:14px;gap:8px}
+ article h2{font-size:23px;margin:4px 0 7px}p,blockquote{font-size:15px;line-height:1.6}.location,.gloss{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.scripture.long h2{font-size:clamp(20px,5.4vw,31px);letter-spacing:.03em}
+.reading .painting.throne img{object-position:center 53%}
+.reading .painting.letter img{object-position:center 50%}
+.reading .painting.nathan img{object-position:center 33%}
+@media(max-width:759px) and (orientation:portrait){
+ .home .painting{bottom:13%}
+ .coverContent{padding-bottom:max(1.5svh,env(safe-area-inset-bottom))}
+ .home .painting:after{background:linear-gradient(to bottom,var(--paper),transparent 37%,transparent 70%,var(--paper) 100%)}
+ .coverContent .brand{margin-top:-.7svh}
+ .night .chapter{text-shadow:0 1px 5px #101920,0 0 10px #101920}
+ .reading:has(.scripture) .painting{flex-basis:34svh}
+}
+@media(max-height:620px) and (orientation:portrait){
+ .reading .painting{min-height:168px;flex-basis:29svh}
+ .reading:has(.scripture) .painting{flex-basis:29svh}
+ .coverContent{padding-top:39px}.kicker{font-size:10px}h1{font-size:54px}
+ .chapter{font-size:12px;letter-spacing:.15em}.home .painting{bottom:16%}
+ .scripture{margin:4px 0 9px}.scripture h2{font-size:20px}.scripture.long h2{font-size:18px}
+ .ask{margin-top:6px}blockquote{margin-top:8px}.rewind{min-height:36px}
+ .reading .location{font-size:11px;height:37px}.gloss{font-size:11px}
+}
+.history small{margin:0 0 6px}
+.sheetbody .timeline{margin:0 0 18px}
+@media(max-height:620px) and (orientation:portrait){
+ .reading .painting.nathan{min-height:145px;flex-basis:26svh}
+ .reading:has(.nathan) .choices{gap:6px;margin-top:10px}
+ .reading:has(.nathan) .location{height:34px}
+}
+@media(max-height:620px) and (orientation:portrait){
+ .reading:has(.choices>button:nth-child(4)) .painting{min-height:132px;flex-basis:23svh}
+}
+.reading article{animation:none}
+.reading .painting{z-index:0}
+.reading .painting img{transform:scale(var(--z,1));animation:camera 13s ease-out both}
+.reading .painting .depart{animation:dissolve .49s ease-in-out both;pointer-events:none}
+@keyframes camera{to{transform:scale(calc(var(--z,1) + .052))}}
+@keyframes dissolve{to{opacity:0}}
+.intertitle{position:fixed;inset:0;background:#101b24;color:#faecd3;display:grid;justify-items:center;align-content:center;gap:20px;z-index:8;animation:interval 1.46s both}
+.intertitle small,.intertitle span{color:#f6c98f;font:15px var(--sans);letter-spacing:.22em}
+.intertitle b{font:500 clamp(30px,6vw,52px) var(--serif);letter-spacing:.15em}
+@keyframes interval{0%,78%{opacity:1}100%{opacity:0}}
+.caption{position:absolute;bottom:39px;left:5%;max-width:90%;z-index:1;display:flex;flex-flow:column;align-items:flex-start;gap:3px;padding:8px 13px;color:white;text-align:left;background:rgba(15,22,27,.86);border-left:2px solid #d7b77f;border-radius:1px;line-height:1.46;font:14px/1.52 var(--sans);letter-spacing:.02em}
+.caption strong{font-weight:500}
+.caption span{display:flex;gap:7px;color:#ffda98;align-items:center;font-size:12px;letter-spacing:.12em}
+.caption svg{width:15px;height:15px}
+.caption.live span svg{animation:pulse 1.35s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.54}}
+.reading .decision{margin-top:16px}
+.decision .pick{background:#fffbf2;border:1px solid #9a7d58;color:#22221f;display:grid;grid-template-columns:auto 1fr auto;gap:14px;padding-inline:16px;letter-spacing:.025em;font:600 16px/1.5 var(--sans);transition:background .13s,color .13s}
+.night .decision .pick{background:#23313e;border-color:#bc9e72;color:#fff5df}
+.decision .pick b{font:16px Georgia,serif;color:var(--sienna);padding-right:13px;border-right:1px solid #b8a380}
+.decision .pick svg{stroke-width:2}
+@media(hover:hover){.decision .pick:hover{background:#f7dfb7;color:#331f13;border-color:#98472d}.night .decision .pick:hover{background:#39495a;color:white}}
+.decision .pick.chosen,.decision .pick:active{background:#8d301e;color:white;outline:2px solid #d8ae67;outline-offset:1px;border-color:#903624}
+.pick.chosen b,.pick.chosen svg,.decision .pick:active b,.decision .pick:active svg{color:#fff3c9}
+.pick.chosen b{font-weight:700}
+.fader{display:grid;grid-template-columns:6em 1fr 2.1em;align-items:center;gap:12px;font:15px var(--sans);min-height:55px}
+.fader input{width:100%;min-width:0;accent-color:#9c4928;height:32px}
+.fader output{text-align:right;font-variant-numeric:tabular-nums}
+.sheetbody .credit{margin-top:20px}
+@media(max-width:370px),(max-height:740px){
+ .caption{bottom:27px;font-size:13px;padding:5px 10px;gap:1px}
+ .decision .pick{padding-inline:11px;gap:10px;font-size:15px}
+ .decision .pick b{padding-right:9px;font-size:14px}
+}
+@media(min-width:760px) and (min-aspect-ratio:1/1),(min-width:1000px),(orientation:landscape) and (max-height:540px){
+ .caption{bottom:9%;left:8%;max-width:78%;font-size:clamp(15px,1.35vw,21px);gap:5px;padding:12px 18px}
+ .caption span{font-size:14px}
+ .reading .decision{margin-top:24px}
+ .decision .pick{font-size:clamp(16px,1.33vw,20px);padding-inline:18px}
+ .reading .painting.gate img{object-position:65% 50%}
+}
+@media(max-height:620px) and (orientation:portrait){
+ .caption{bottom:26px;max-width:94%;left:3%;font-size:12px;flex-direction:row;align-items:center;gap:6px}
+ .caption span{font-size:11px;letter-spacing:0;flex:none}
+ .reading header{padding-top:6px}
+ .reading .round{height:38px}
+}
+.caption:not(:has(strong)){min-height:42px}
+.caption:not(:has(strong)) span:after{content:"重听";font-size:12px;border-left:1px solid #e7cca875;padding-left:8px;color:#fdf5e3}
+.caption.live:not(:has(strong)) span:after{content:"播放中"}
+.reading .painting.gate img{object-position:78% 50%}
+@media(max-width:759px) and (orientation:portrait){.reading .painting.valley img{object-position:75% 50%}}
+.english{font:13px var(--sans);letter-spacing:.22em;text-indent:.22em}
+.status,.step{background:#1c2831eb;border:1px solid #b4966dba;color:#ffedcd;font:600 13px/1.5 var(--sans);padding:6px 12px;letter-spacing:.05em;border-radius:2px;white-space:nowrap}
+.status{margin-right:auto;margin-left:12px}
+.status.passed,.status.complete{background:#194838;color:#fcf4d7;border-color:#aad5b1}
+.insight{font:600 15px/1.6 var(--sans);color:#275f4e;border-left:2px solid;padding-left:10px;margin:0 0 10px}
+.night .insight{color:#addebc}
+.decision .pick.missed:not(.chosen){background:#f5e7db;color:#83422e;border-color:#a86248}
+.night .decision .pick.missed:not(.chosen){background:#35292b;color:#ffbea9;border-color:#af695a}
+.decision .pick em{font:500 12px var(--sans);white-space:nowrap}
+.decision .pick.chosen.good,.decision .pick.good:hover{background:#205341;border-color:#316456;color:white;outline-color:#a7d9ad}
+.decision .pick.chosen.bad,.decision .pick.bad:hover{background:#802d24;color:white}
+.decision .pick.chosen b{color:white}
+.ending{background:#11171e;color:#f6e8cf;display:flex;flex-direction:column;min-height:100svh;--paper:#11171e}
+.ending .round{background:#101821cc}
+.ending header{padding-top:max(12px,env(safe-area-inset-top))}
+.still{position:relative;flex:1 0 clamp(174px,30svh,420px);overflow:hidden}
+.still img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 36%;filter:grayscale(.82) sepia(.24) brightness(.74);animation:finalFrame 1.05s ease-out both}
+.still:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0a0c0f33,transparent 38%,#11171e 99%),linear-gradient(90deg,#66130d55,transparent)}
+.still.brother img,.still.court img{object-position:center 22%}
+.still.throne img,.still.letter img{object-position:center 54%}
+@keyframes finalFrame{from{transform:scale(1.08);opacity:.5}}
+.finish{z-index:1;position:relative;margin:-54px auto 0;padding:0 clamp(21px,6.4vw,46px) max(8px,env(safe-area-inset-bottom));max-width:650px;width:100%}
+.endingTitle{display:flex;gap:14px;align-items:center;color:#ecd4b0;font:13px var(--sans);letter-spacing:.13em;text-shadow:0 1px 3px black}
+.seal{background:#8e3026;color:#fff0d5;border:1px solid #e48e65;outline:1px solid #812d26;padding:5px 12px;font-weight:600;letter-spacing:.22em}
+.finish h2{font:700 clamp(25px,3.65svh,37px)/1.42 var(--serif);letter-spacing:.045em;margin:12px 0 6px;text-wrap:balance}
+.finish h3{margin:18px 0 5px;font:600 15px var(--sans);color:#f5a789;letter-spacing:.1em}
+.finish p{font:clamp(16px,2.08svh,20px)/1.68 var(--serif);color:#fcf0d8}
+.yourChoice{font:14px/1.55 var(--sans);margin:0 0 15px;color:#dabf9f}
+.clue{border-top:1px solid #b89c675c;margin:17px 0 21px;padding-top:14px}
+.clue small{display:flex;gap:9px;align-items:center;margin-bottom:6px;color:#ebc387;letter-spacing:.04em;font-size:14px}
+.clue svg{width:17px}
+.clue p{font:15px/1.66 var(--sans);color:#dfd2be}
+.retry{background:#f1d7a6;min-height:54px;color:#242326;font-size:17px;font-weight:700;width:100%;outline:1px solid #927457;outline-offset:-5px;letter-spacing:.09em;gap:11px}
+.retry:hover{background:#ffebbc}
+.rehear{width:100%;min-height:41px;color:#cfb898;font:13px var(--sans)}
+.rehear svg{width:16px}
+.finish h2:focus,.ask:focus{outline:none}
+.reading.deciding .painting{flex-basis:32svh;min-height:180px}
+.deciding article h2{margin:4px 0 8px}
+.deciding .scripture{margin:2px 0 12px}
+.deciding .ask{margin-top:8px}
+.deciding .decision{margin-top:12px}
+@media(max-width:375px),(max-height:740px){
+ .status,.step{font-size:12px;padding:5px 7px;margin-left:4px;letter-spacing:0}
+ .tools{gap:4px}.reading .book{padding:0 10px}
+ .finish{margin-top:-43px}
+ .still{flex-basis:25svh}
+ .finish h2{font-size:24px;margin:9px 0 4px}
+ .finish p{font-size:15px;line-height:1.56}
+ .finish h3{margin:10px 0 3px}
+ .yourChoice{font-size:13px;margin-bottom:9px}
+ .clue{margin:12px 0;padding-top:10px}
+ .clue p{font-size:14px}
+ .retry{min-height:48px;font-size:16px}
+ .rehear{min-height:36px}
+ .reading.deciding .painting{min-height:142px;flex-basis:27svh}
+ .decision .pick.missed{gap:5px}
+}
+@media(max-width:340px){
+ .reading .round{width:38px;height:38px}
+ .reading .book{width:auto;font-size:12px;gap:4px;padding:0 7px}
+ .reading header{padding-inline:3%}
+ .status.complete{font-size:11px}
+ .reading.deciding .decision .pick{font-size:14px;min-height:44px;padding:8px 10px}
+ .reading.deciding .painting{min-height:140px;flex-basis:25svh}
+ .finish h2{font-size:21px}
+ .finish{padding-inline:17px}
+ .still{min-height:125px}
+}
+@media(min-width:760px) and (min-aspect-ratio:1/1),(min-width:1000px),(orientation:landscape) and (max-height:540px){
+ .ending{display:grid;grid-template-columns:46% 54%;align-items:center}
+ .still{position:absolute;inset:0 51% 0 0}
+ .still:after{background:linear-gradient(90deg,transparent 60%,#11171e),linear-gradient(0deg,#10172277,transparent)}
+ .finish{grid-column:2;margin:0 auto;padding:86px 5vw 24px 4vw;max-width:720px}
+ .finish h2{font-size:clamp(27px,3vw,44px)}
+ .finish p{font-size:clamp(16px,1.35vw,21px)}
+ .reading .status{margin-left:18px}
+}
+@media(max-width:440px){.status{margin-left:5px;padding:5px 7px;letter-spacing:0;font-size:12px}.location{flex-wrap:wrap;row-gap:6px}.gloss{max-width:100%;white-space:normal;text-align:left}.chapter,.english{letter-spacing:.12em}.intertitle small{text-align:center;letter-spacing:.1em}.reading article footer span{text-align:right;max-width:68%}.rewind{flex-shrink:0}}
+.home .painting.sunset img,.home .painting.city img,.home .painting.giant img,.home .painting.anointKing img{object-position:43% 48%}
+.home:has(.painting:is(.sunset,.city,.giant,.anointKing)) .brand,.home .chapter{text-shadow:0 0 7px var(--paper),0 0 13px var(--paper)}
+</style><link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" href="./icon-192.png">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="大卫">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="从伯利恒到大卫城，进入大卫一生的 29 次抉择。">
+<style>#opening{height:100svh;min-height:420px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px;text-align:center;padding:20px;background:radial-gradient(ellipse at 50% 45%,#fff9e9,#f4e6d0)}
+#opening img{border-radius:24px;box-shadow:0 14px 24px #1c314225}
+#opening h1{font-size:48px;margin:8px 0 0}#opening b{font-weight:500;letter-spacing:.25em;text-indent:.25em;color:var(--sienna)}
+#opening progress{width:210px;height:5px;accent-color:var(--sienna);margin-top:24px}#load{margin:0;color:var(--dim);font:14px/1.6 var(--sans)}#again{width:180px}#again[hidden]{display:none}
+.home .install{height:40px;min-width:118px;border:1px solid #9b6e4d60;border-radius:22px;font:14px var(--sans);background:var(--paper);padding:0 14px;color:var(--sienna)}
+.install svg{width:16px;height:16px}.home .coverContent{padding-top:max(81px,calc(env(safe-area-inset-top) + 57px))}
+#offlineState{color:var(--sienna);font-weight:600}.sheetbody .devices{font:16px/1.8 var(--sans);padding-left:23px}.devices li{margin:14px 0}
+@media(max-height:700px) and (orientation:portrait){.home .coverContent{padding-top:max(63px,calc(env(safe-area-inset-top) + 49px))}.home header{padding-top:max(6px,env(safe-area-inset-top))}.home h1{font-size:52px}}
+@media(min-width:1000px),(orientation:landscape) and (max-height:540px){.home .coverContent{padding-top:max(61px,env(safe-area-inset-top))}.home .install{margin-left:auto;margin-right:12px}}
+@media(display-mode:standalone){main,.home{min-height:100dvh}.home{height:100dvh}}
+</style></head>
+<body><main id="game"><div id="opening"><img src="./icon-192.png" alt="" width="108" height="108"><h1>大卫</h1><b>从羊圈到王城</b><progress value="0" max="100"></progress>
+<p id="load" role="status">正在准备故事与声音，首次约 23 MB</p>
+<button class="pick solo" id="again" hidden>重新载入</button>
+<noscript>请在启用 JavaScript 的浏览器中打开。</noscript></div>
+</main><dialog id="sheet" aria-labelledby="dlgTitle"></dialog>
+<script>const art={};
+// Each decision is a tuple [label, destination, optional memory key and value].
+// The game rebuilds memories from the path so rewind always undoes later choices.
+const notes = {
+ horn:['角里的油','撒母耳记上 16:1–5','扫罗还在位，先知撒母耳却要去膏立下一位王。把油盛在兽角中，到了上帝指明的人面前，再用油膏他。这里的“膏”指用油涂抹，表明上帝拣选了这位将来的王。','你知道此行的缘由。城里的长老只听你说要来献祭。'],
+ feast:['谁还没入席','撒母耳记上 16:6–13','伯利恒是耶西一家的家乡。撒母耳请他们来一同献祭。大卫还在野外，撒母耳要等他来，才肯入席。','经文没有说明耶西为什么让大卫留在羊群旁，也没有说这家人不爱他。'],
+ heart:['人的眼光','撒母耳记上 16:6–7、12','撒母耳看见以利押的身材就有了人选。等大卫出场，经文也特意写了他的相貌。','长得好看与否，能告诉你多少关于一个人的事？'],
+ flock:['谁在看守羊群','撒母耳记上 16:11、17:15','大卫受膏之后，扫罗仍然为王。大卫曾为扫罗弹琴，也会回伯利恒替父亲牧羊。','诗篇 78:70–72 回望大卫的一生，把照看羊群和牧养百姓写在了一起。'],
+ food:['给哥哥送去的食物','撒母耳记上 17:17–22','以拉谷是两军对峙的地方。耶西让大卫带烘过的谷物和十个饼给哥哥，还备了十块奶饼给千夫长，也就是军中的长官。','父亲还要他问候哥哥们，带一件凭据回来。经文没有说明那件凭据是什么。'],
+ care:['两次交托','撒母耳记上 17:20、22','清早出发前，大卫把羊交给人看守。抵达营地，他又把所带的东西留给看守物件的人。','如果读得太快，这两次交托很容易被忽略。'],
+ first:['同一个以利押','撒母耳记上 16:6–7、17:13、28–30','曾让撒母耳觉得最像王的那个人，正是大卫的长兄。后来，他确信自己看透了弟弟的心。','经文写出他的怒气，却没有说他听见了上帝对撒母耳的提醒，也没说他在嫉妒大卫。']
+}
+const parts={
+ road:['伯利恒路上','撒母耳','壹'], hall:['耶西家中','撒母耳','贰'], hills:['伯利恒郊野','大卫','叁'],
+ call:['耶西家中','大卫','肆'], valley:['以拉谷','大卫','伍'], after:['重读经文','大卫','终']
+}
+const scenes={
+ road:{part:'road',pic:'samuel',note:'horn',ref:'撒上 16:1–3',title:'角里的油',body:'你是先知撒母耳。扫罗还坐在王位上，耶和华却要你去伯利恒，在耶西的儿子中膏立下一位王。',say:'我怎么能去呢？扫罗一听见，就会杀我。',who:'撒母耳',choices:[['带着惧怕，听上帝的吩咐','town'],['如果我把这事告诉长老呢？','fear']]},
+ fear:{part:'road',pic:'samuel',kind:'假设推演',title:'谁来守住这个秘密？',body:'如果你请长老陪你去见耶西，他们便得决定，要不要一起担下这个风险。你原想找人分担惧怕，却可能把惧怕也交给了他们。',choices:[['回到经文，听上帝怎样回答','town']]},
+ town:{part:'road',pic:'samuel',ref:'撒上 16:3–5',title:'城门前的问话',body:'你照着吩咐，牵一头小母牛来到伯利恒。城里的长老们战战兢兢地迎上来。',say:'你是为平安来的吗？',who:'城中长老',choices:[['告诉他们，我为平安而来献祭','eliab']]},
+ eliab:{part:'hall',pic:'court',ref:'撒上 16:5–6',note:'feast',title:'第一个走来的人',body:'耶西带儿子们来到你面前。走在最前面的以利押身材高大。你的手触到了盛油的角。',question:'你心里有了人选吗？',choices:[['他站出来，就像一位王','guess','first','looks'],['我想再听听他怎么说','voice','first','voice'],['我还不知道，先等一等','wait','first','wait']]},
+ guess:{part:'hall',pic:'court',kind:'假设推演',title:'如果现在就选他',body:'你向前一步，却忽然想起，出发时上帝只说会指明一个人。到现在为止，你听到的只有自己心里的声音。',choices:[['放下手，听一听','eyes']]},
+ voice:{part:'hall',pic:'court',kind:'假设推演',title:'一句得体的回答',body:'你正要开口问他。可即使他答得让你满意，你凭这几句话，又能看见多少？',choices:[['先听耶和华怎样说','eyes']]},
+ wait:{part:'hall',pic:'court',ref:'撒上 16:6',title:'撒母耳的第一眼',body:'你选择等候。经文却让我们听见，撒母耳看见以利押时，心里已经认定了一个人。',choices:[['听耶和华怎样说','eyes']]},
+ eyes:{part:'hall',pic:'court',note:'heart',ref:'撒母耳记上 16:7',verse:'人是看外貌，\n耶和华是看内心。',body:'耶和华没有拣选以利押。',choices:[['让其他儿子从面前经过','seven']]},
+ seven:{part:'hall',pic:'court',ref:'撒上 16:8–11',title:'七个人都过去了',body:'亚比拿达过去了。沙玛也过去了。直到第七个儿子走过，你还是没有听见那句吩咐。',choices:[['问耶西，儿子们都到齐了吗？','absent'],['回头再看一眼以利押','again']]},
+ again:{part:'hall',pic:'court',kind:'假设推演',title:'还是这七个人',body:'你再看一遍。面前的人一个也没变。你开始怀疑，自己是不是一直只在眼前这几个人中找答案。',choices:[['问问还有谁没来','absent']]},
+ absent:{part:'hall',pic:'samuel',ref:'撒上 16:11',title:'席前的等候',say:'还有一个最小的，看哪，他正在放羊。',who:'耶西',body:'你请耶西派人去叫他。那孩子来以前，大家都不入席。',choices:[['去旷野，成为那个牧羊人','meadow']]},
+ meadow:{part:'hills',pic:'field',kind:'情境想象',title:'山坡上的清晨',body:'现在，你是大卫。回到这天清早，只有羊铃和风声。羊群在石坡上渐渐散开，一只小羊还留在你脚边。',question:'出发前，你先做什么？',choices:[['领小羊回到母羊身边','lamb','field','lamb'],['登上高处，数一遍羊群','count','field','count']]},
+ lamb:{part:'hills',pic:'field',kind:'情境想象',title:'熟悉的声音',body:'你蹲下来等了一会儿。母羊一声叫唤，小羊便挣开你的手，朝那声音跑去。山坡下，另一个声音正在喊你的名字。',choices:[['迎向来人','summon']]},
+ count:{part:'hills',pic:'cover',kind:'情境想象',title:'石头后面',body:'少了一只。你往前走了几步，才看见石头后面露出一双耳朵。你松了口气。远处，有人沿山路朝你跑来。',choices:[['迎向来人','summon']]},
+ summon:{part:'hills',pic:'field',ref:'撒上 16:11–12',title:'他们都在等你',body:'父亲派人来叫你回去。你还不知道，就在不远的家中，有七个哥哥已经从先知面前走过。',choices:[['跟来人回伯利恒','anoint']]},
+ anoint:{part:'call',pic:'oil',ref:'撒母耳记上 16:12',verse:'起来，膏他，\n因为这就是他了。',body:'这是耶和华对撒母耳说的话。你站在哥哥们中间，先知举起盛油的角，膏了你。',choices:[['后来，我去了哪里？','return']]},
+ return:{part:'call',pic:'cover',note:'flock',ref:'撒上 16:13–23、17:15',title:'又回到羊群中',body:'从那天起，耶和华的灵大大感动你。可是王位上仍坐着扫罗。后来，你进宫为他弹琴，也常回家为父亲放羊。',choices:[['那天，父亲要我去送粮','bread']]},
+ bread:{part:'valley',pic:'field',note:'food',ref:'撒上 17:17–20',title:'往以拉谷去',body:'三个哥哥随扫罗出征了。清早，父亲让你带上谷物和饼，去营里看望他们。羊群已经醒来。',choices:[['把羊交托给看守的人','guard','sheep','kept'],['先赶路，回来再顾羊呢？','leave','sheep','rush']]},
+ leave:{part:'valley',pic:'field',kind:'假设推演',title:'身后的羊铃',body:'如果现在就走，父亲交给你的两件事便只顾得上一件。你停在坡下，回头望向没有人照看的羊群。',choices:[['重读第 20 节，看大卫如何安排','guard']]},
+ guard:{part:'valley',pic:'cover',ref:'撒上 17:20–23',title:'抵达营地',body:m=>(m.sheep==='rush'?'经文里的大卫先找人看守羊群，才带着食物出发。':'有人接手照看羊群，你才带着食物上路。')+'到了营地，你听见呐喊声。哥哥们已经往前去了。',choices:[['把东西托给看守物件的人，跑去问安','challenge']]},
+ challenge:{part:'valley',pic:'brother',ref:'撒上 17:23–28',title:'你来做什么？',body:'你听见歌利亚向以色列人骂阵，便向身边的人打听。长兄以利押听见，生气地转向你。',say:'在旷野的那几只羊，你交托谁了呢？',who:'以利押',choices:[['回想出发时做过的事','remember'],['听哥哥把话说完','anger']]},
+ remember:{part:'valley',pic:'field',ref:'撒上 17:20、22',note:'care',title:'已经交托过了',body:'清早，羊有了看守。进营时，东西也有人照管。你记得这两次交托。长兄接下来的话，却说到了另一件事。',choices:[['回到哥哥面前','anger']]},
+ anger:{part:'valley',pic:'brother',ref:'撒上 17:28',title:'他说他知道',say:'我知道你的骄傲和你心里的恶意，你下来只是为了看战争！',who:'以利押',question:'换作你，会怎样回应？',choices:[['把早晨发生的事告诉他','explain','reply','tell'],['问一句，转身继续打听','actual','reply','ask'],['问他，凭什么断定我的心？','ask','reply','why']]},
+ explain:{part:'valley',pic:'brother',kind:'假设推演',title:'我已经交托了',body:'你从父亲的嘱咐讲到清早的托付。你能说清羊群交给了谁，却找不到一件凭据，能把自己的心交给哥哥看。',choices:[['回到经文，听大卫的回答','actual']]},
+ ask:{part:'valley',pic:'brother',kind:'假设推演',title:'话到嘴边',body:'你想反问他是不是嫉妒。可你突然发现，自己也正要替他断定心里的动机。',choices:[['回到经文，听大卫的回答','actual']]},
+ actual:{part:'valley',pic:'brother',ref:'撒上 17:29–30',note:'care',title:'大卫的回答',say:'我现在做了什么呢？只是问一句话也不可以吗？',who:'大卫',body:'说完，大卫便转向别人，继续问刚才的事。',choices:[['想起伯利恒的那一天','echo']]},
+ echo:{part:'after',pic:'court',ref:'撒母耳记上 16:7',note:'first',verse:'人是看外貌，\n耶和华是看内心。',body:m=>({looks:'当你是撒母耳，你一眼就觉得以利押像王。',voice:'当你是撒母耳，你想先听听以利押怎么说。',wait:'当你是撒母耳，你选择等一等。'}[m.first]||'那次在伯利恒，撒母耳看见了以利押。')+'今天，说他知道你内心的，正是那个人。',choices:[['翻到另一卷书','psalm']]},
+ psalm:{part:'after',pic:'field',ref:'诗篇 78:72',verse:'于是，他以纯正的心牧养他们，\n用巧妙的手引导他们。',body:m=>(m.field==='count'?'还记得藏在石头后面的那一只羊吗？':'还记得你送回母羊身边的那只小羊吗？')+'诗人回望大卫的一生，写到他离开羊圈，去牧养以色列百姓。',choices:[['收起这一页','end']]},
+ end:{part:'after',pic:'cover',title:'那几只羊',ref:'序章完',body:m=>({tell:'你想把那天清早的事解释给哥哥听。',why:'你想请哥哥别急着判断你的心。',ask:'你和大卫一样，问了一句，便转向旁人。'}[m.reply]||'哥哥说他看透了你的心。')+'下次你确信自己看透了谁，你还会多问一句什么？',end:true}
+}
+
+// A separate non-linear opening. The night setting and transitions into memory are dramatic staging.
+Object.assign(parts,{
+ palace:['耶路撒冷王宫','大卫','引'],past:['王宫的回声','大卫','壹'],sent:['耶路撒冷','乌利亚','贰'],
+ hill:['多年前 · 伯利恒','大卫','叁'],awake:['重回王宫','大卫','肆'],prayer:['重读经文','大卫','终']
+})
+Object.assign(notes,{
+ prophet:['来见王的人','撒母耳记下 11:27、12:1–7','先知拿单受上帝差遣来见大卫。前一章大卫接连派人办事，如今有一位奉差遣而来的人，站到了王面前。','这里把两章的事倒过来讲。经文没有交代拿单来访的时辰，王宫之夜是为这个开场安排的情境。'],
+ poor:['家里的小母羊','撒母耳记下 12:1–6','这只小羊同穷人的孩子一起长大，吃他的食物，喝他杯中的水，在他怀中睡觉。他待它如同女儿。','拿单没有一开始就说出大卫的名字。他先让王听见一个家庭怎样失去了所爱的。'],
+ roof:['谁站在屋顶上','撒母耳记下 11:2–4','古代以色列有可以上去活动的平屋顶。申命记 22:8 还提到为新房的屋顶安栏杆，以防人跌落。','经文说大卫在王宫平顶上，没有说拔示巴在哪里沐浴，也没有说她看见了大卫。'],
+ seal:['亲手带去','撒母耳记下 11:9–17','乌利亚想到同伴仍在野外，不肯独自回家享受。后来大卫让他把一封信带给约押，信里的安排要置他于死地。','圣经没有说乌利亚是否知道信的内容。信件外形和交接动作是画面的想象。'],
+ brave:['名单的最后','撒母耳记下 23:8、39','很多章以后，再读大卫勇士的名单。写在末尾的那个人，正是赫人乌利亚。','他的名字也出现在历代志上 11:41。名单没有说明他和大卫私下的交情。'],
+ lament:['两句话之间','撒母耳记下 11:25–27','大卫请约押不要难过。两节之后，叙述者说大卫所行的事在耶和华眼中是恶。按 NET 译本第 25、27 节译注，这两处希伯来语都说到这事在谁眼中看为恶。','夹在这两句话之间的第 26 节，写的是拔示巴为丈夫哀哭。'],
+ ps51:['诗题里的名字','诗篇 51 题注、4、10、14 节','诗题把这首诗和拿单来见大卫的事连在一起。诗里除了求一颗清洁的心，还求上帝救他脱离流人血的罪。','把诗与王宫那一幕放在一起读，是本篇的编排。经文没有说大卫在拿单面前当场唱了这篇诗。']
+})
+const dark=(part,pic,scene)=>({part,pic,dark:true,...scene})
+Object.assign(scenes,{
+ night:dark('palace','nathan',{ref:'撒母耳记下 12:7',verse:'你就是那人！',note:'prophet',body:'你是大卫王。先知拿单刚讲完一个夺人所爱的故事。现在，他指向了你。',question:'你最先想起什么？',choices:[['我刚听过的那只小羊','courtNight','trace','lamb'],['我亲手交出去的那封信','memory','trace','letter'],['我等使者回来的那个黄昏','roof','trace','roof']]}),
+ courtNight:dark('past','throne',{ref:'撒下 12:1–4',title:'一个来客',note:'poor',body:'你重新听见拿单的故事。富人有成群的牛羊。客人来了，他舍不得用自己的，竟拿走了穷人家唯一的小母羊来待客。',question:'你想让富人面对什么？',choices:[['要他偿还穷人的损失','verdict','judgment','owe'],['要他先听这一家人的故事','listen','judgment','hear']]}),
+ listen:dark('past','nathan',{kind:'假设推演',title:'如果富人肯听',body:'你想让他听穷人讲一讲，小羊夜里是怎样睡在他怀里的。你想看看，这人听完，还能不能只谈一只羊的价钱。',choices:[['听听经文里大卫怎样判','verdict']]}),
+ verdict:dark('past','nathan',{ref:'撒下 12:5–7',title:'判词落下',body:'经文中的大卫勃然大怒，认为那人该死，还应当赔偿四倍，因为他没有怜悯的心。拿单让这句话转了个方向。',choices:[['想起那封信','memory']]}),
+ roof:dark('past','throne',{ref:'撒下 11:2–4',note:'roof',title:'两道命令之间',body:'你从王宫平顶上看见一个妇人。你派人打听，有人告诉你，她叫拔示巴，是赫人乌利亚的妻子。',question:'已经听见她的身份，你下一步会怎么做？',choices:[['让使者退下，到此为止','stop','order','stop'],['派人接她来','send','order','send']]}),
+ stop:dark('past','throne',{kind:'假设推演',title:'使者退下了',body:'今夜，门外再没有传来脚步声。你没有下第二道命令。这个选择改变了今晚的事。至于往后的一生，经文没有给出答案。',choices:[['换回经文里的大卫，读他的选择','record']]}),
+ send:dark('past','throne',{kind:'假设推演',title:'如果她没有来',body:'使者一个人回来，只说她没有来。他站在门口，等你的下一句话。',question:'你要他做什么？',choices:[['不必再去了','recall','returning','stop'],['再去一趟，问个明白','repeat','returning','again']]}),
+ recall:dark('past','throne',{kind:'假设推演',title:'收回那句话',body:'你让他回家。使者不需要知道你为什么改了主意。你自己呢？',choices:[['回到第 4 节，读经文里的经过','record']]}),
+ repeat:dark('past','throne',{kind:'假设推演',title:'又一次差遣',body:'你只想听一个理由。使者听见的，却是王要他再去一趟。同样一句话，从王口中说出来，会多出怎样的分量？',choices:[['回到第 4 节，读经文里的经过','record']]}),
+ record:dark('past','throne',{ref:'撒下 11:4–6',title:'经文记下的那一晚',body:'经文记载，大卫派人把拔示巴接来，与她同寝。后来她托人告知自己怀了孕。大卫又派人，要约押差乌利亚回来。',choices:[['接着读乌利亚的故事','memory']]}),
+ memory:dark('past','letter',{ref:'撒下 11:14–15',note:'seal',title:'一封给约押的信',body:'大卫在信里安排乌利亚的死，又把这封信交给乌利亚本人带去。',choices:[['回到交信的清晨，成为乌利亚','handoff']]}),
+ handoff:dark('sent','letter',{kind:'情境想象',title:'轮到你伸出手',body:'现在，你是乌利亚。王把一封给约押的信递到你面前。你记得自己曾向王解释，为什么回到城里却没回家。',choices:[['想起那些仍在野外的同伴','tents'],['接下这封信','news']]}),
+ tents:dark('sent','letter',{ref:'撒下 11:9–13',title:'宫门外的一夜',body:'约柜还在棚里，约押和同伴们仍在野外安营。你说，自己怎能独自回家吃喝，与妻子同寝呢？那一夜，你和王的仆人一同留在宫门外。',choices:[['回到清晨，接下这封信','news']]}),
+ news:dark('past','throne',{ref:'撒下 11:17、24–27',note:'lament',title:'后来传回的消息',body:'乌利亚和另外几名士兵死了。大卫托人转告约押，不要为此难过。拔示巴听见丈夫死了，为他哀哭。',choices:[['在王的记忆里，回到最初的山坡','hill']]}),
+ hill:{part:'hill',pic:'field',kind:'情境想象',title:'还没有王冠的时候',body:'多年以前，你是伯利恒的牧羊少年大卫。母羊在坡上叫个不停。你在橄榄树下，发现一只落单的小羊。',choices:[['抱起它，去找母羊','hold','field','carry'],['蹲下来，让它听母羊的声音','hear','field','hear']]},
+ hold:{part:'hill',pic:'field',kind:'情境想象',title:'怀里的重量',body:'它比你以为的还要轻。你沿着石坡走过去，母羊已经迎了上来。山下也有人在找你。',choices:[['回去见父亲','called']]},
+ hear:{part:'hill',pic:'field',kind:'情境想象',title:'认得的声音',body:'小羊竖起耳朵，向坡上跑去。就在这时，山下也有人喊起你的名字。',choices:[['回去见父亲','called']]},
+ called:{part:'hill',pic:'oil',note:'flock',ref:'撒上 16:11–13',title:'先知等候的人',body:'你的哥哥们都在。先知撒母耳正在等你。他用角里的油膏了你。多年以后，拿单向你提起，正是上帝膏你作以色列的王。',choices:[['回到拿单面前','nightEcho']]},
+ nightEcho:dark('awake','nathan',{ref:'撒下 12:7–9',note:'brave',title:'你就是那人',body:m=>(m.trace==='lamb'?(m.judgment==='owe'?'你希望富人赔偿。':'你曾盼望富人听见穷人的故事。'):m.trace==='roof'?(m.order==='stop'||m.returning==='stop'?'推演里，你曾让使者停下。回到经文，拿单向大卫追责。':'你记起那次差遣。'):'你记起从自己手中递出去的信。')+'拿单说出那个名字。赫人乌利亚。大卫夺了他的妻，又借别人的手杀了他。',choices:[['听大卫怎样回答','confess']]}),
+ confess:dark('awake','throne',{ref:'撒母耳记下 12:13',verse:'我得罪耶和华了！',body:'大卫向拿单认罪。拿单告诉他，耶和华已经除去他的罪。',choices:[['翻开与此事相连的诗篇','prayer']]}),
+ prayer:dark('prayer','throne',{ref:'诗篇 51:10',note:'ps51',verse:'上帝啊，\n求你为我造清洁的心，\n使我里面重新有正直的灵。',body:m=>m.field==='carry'?'回想你怀里那只小羊。后来，这双手递出了一封信。如今，大卫求上帝改变的是什么？':'你记得小羊怎样认出母羊的声音。多年后，拿单的话终于让王停下来。如今，他为自己求什么？',choices:[['回到那片牧场','last']]}),
+ last:{part:'prayer',pic:'field',ref:'倒叙完',title:'从羊圈中召来',body:'诗篇 78:70–72 说，上帝把大卫从羊圈召来，要他牧养自己的百姓。重读那个穷人和羊的故事，你又想起了谁？',end:true}
+})
+
+const sounds={},lines={
+ "night": [
+  "拿单",
+  "大卫，你就是那人！"
+ ],
+ "eliab": [
+  "撒母耳",
+  "这就是耶和华拣选的人吧？"
+ ],
+ "town": [
+  "长老",
+  "先知啊，你是为平安来的吗？"
+ ],
+ "anger": [
+  "以利押",
+  "你下来只是为了看战争！"
+ ],
+ "actual": [
+  "少年大卫",
+  "我现在做了什么呢？只是问一句话也不可以吗？"
+ ],
+ "eyes": [
+  "经文",
+  "人是看外貌，耶和华是看内心。"
+ ],
+ "meadow": [
+  "少年大卫",
+  "别怕，小家伙，我带你回去。"
+ ],
+ "send": [
+  "使者",
+  "我主我王，她没有来。"
+ ],
+ "memory": [
+  "大卫王",
+  "乌利亚，把这封信，亲手交给约押。"
+ ],
+ "handoff": [
+  "乌利亚",
+  "是，我的王。我会亲手交给他。"
+ ],
+ "fear": [
+  "旁白",
+  "你原想找人分担惧怕，却可能把惧怕也交给了他们。"
+ ],
+ "guess": [
+  "撒母耳",
+  "慢着。这是谁的声音？"
+ ],
+ "voice": [
+  "撒母耳",
+  "听他说几句话，我就能看清他的心吗？"
+ ],
+ "wait": [
+  "旁白",
+  "你选择等候。可在那一刻，先知心里已经有了人选。"
+ ],
+ "seven": [
+  "撒母耳",
+  "你的儿子，都在这里了吗？"
+ ],
+ "again": [
+  "撒母耳",
+  "还有一个儿子，他在哪里？"
+ ],
+ "absent": [
+  "耶西",
+  "我还有个小儿子，他正在放羊呢。"
+ ],
+ "lamb": [
+  "远处的呼唤",
+  "大卫！大卫！你父亲叫你回去！"
+ ],
+ "count": [
+  "少年大卫",
+  "原来你躲在石头后面啊。"
+ ],
+ "summon": [
+  "远处的呼唤",
+  "快回来吧，大卫，大家都在等你！"
+ ],
+ "anoint": [
+  "经文",
+  "起来，膏他，因为这就是他了。"
+ ],
+ "return": [
+  "少年大卫",
+  "我又回到伯利恒，替父亲放羊了。"
+ ],
+ "bread": [
+  "耶西",
+  "大卫，带上这些饼，去看看你的哥哥们。"
+ ],
+ "leave": [
+  "少年大卫",
+  "等一等。我要是走了，谁来照看羊群？"
+ ],
+ "guard": [
+  "少年大卫",
+  "劳驾，替我看一下这些东西。我要去找我哥哥。"
+ ],
+ "challenge": [
+  "以利押",
+  "你下来做什么呢？在旷野的那几只羊，你交托谁了呢？"
+ ],
+ "remember": [
+  "少年大卫",
+  "出发前，我明明已经把羊交给人看守了。"
+ ],
+ "explain": [
+  "少年大卫",
+  "是父亲让我来的。我已经把羊交给人看守了。"
+ ],
+ "ask": [
+  "少年大卫",
+  "哥哥，你怎么知道，我心里在想什么？"
+ ],
+ "psalm": [
+  "经文",
+  "于是，他以纯正的心牧养他们，用巧妙的手引导他们。"
+ ],
+ "end": [
+  "旁白",
+  "下一次，当你确信自己看透了谁，你会多问一句什么？"
+ ],
+ "courtNight": [
+  "拿单",
+  "那富人舍不得自己的羊，竟取走了穷人家，唯一的小母羊。"
+ ],
+ "listen": [
+  "旁白",
+  "若他愿意听听，小羊是怎样在主人怀里睡着的呢？"
+ ],
+ "verdict": [
+  "大卫王",
+  "他必须偿还小母羊四倍，因为他没有怜悯的心。"
+ ],
+ "roof": [
+  "使者",
+  "她是赫人乌利亚的妻子，拔示巴。"
+ ],
+ "stop": [
+  "旁白",
+  "那一夜，门外再没有传来脚步声。"
+ ],
+ "recall": [
+  "大卫王",
+  "回去吧。不必再去了。"
+ ],
+ "repeat": [
+  "大卫王",
+  "再去一趟，替我问个明白。"
+ ],
+ "record": [
+  "拔示巴",
+  "我怀孕了。"
+ ],
+ "tents": [
+  "乌利亚",
+  "同伴们还在野外。"
+ ],
+ "news": [
+  "使者",
+  "乌利亚也死了。"
+ ],
+ "hill": [
+  "旁白",
+  "许多年前，你还只是伯利恒的一个牧羊少年。"
+ ],
+ "hold": [
+  "少年大卫",
+  "我带你回去，去找你的母亲。"
+ ],
+ "hear": [
+  "少年大卫",
+  "你听，你母亲就在那边。"
+ ],
+ "called": [
+  "旁白",
+  "你的哥哥们都在。先知正在等你。"
+ ],
+ "nightEcho": [
+  "拿单",
+  "我膏你作以色列的王。"
+ ],
+ "confess": [
+  "大卫王",
+  "我得罪耶和华了！"
+ ],
+ "prayer": [
+  "经文",
+  "上帝啊，求你为我造清洁的心，使我里面重新有正直的灵。"
+ ],
+ "last": [
+  "旁白",
+  "上帝把大卫从羊圈召来，要他牧养自己的百姓。"
+ ],
+ "road": [
+  "撒母耳",
+  "我怎么能去呢？扫罗一听见，就会杀我。"
+ ],
+ "echo": [
+  "经文",
+  "人是看外貌，耶和华是看内心。"
+ ],
+ "stray": [
+  "旁白",
+  "天黑了，那只小羊还没有回来。"
+ ],
+ "blame": [
+  "旁白",
+  "你一开口，就把过错推给了别人。"
+ ],
+ "banish": [
+  "旁白",
+  "宫门关上了，王再也听不见劝告。"
+ ],
+ "hunt": [
+  "旁白",
+  "你找遍全城，却漏掉了王宫。"
+ ],
+ "summons": [
+  "旁白",
+  "乌利亚再也没有回到家中。"
+ ],
+ "judge": [
+  "旁白",
+  "你凭一封信，就定了他的罪。"
+ ],
+ "lost": [
+  "旁白",
+  "你走远了，小羊还留在原地。"
+ ],
+ "excuse": [
+  "旁白",
+  "你保住了王的颜面，却没有承认自己的罪。"
+ ],
+ "giant": [
+  "旁白",
+  "谷的那一头，有一个人，已经喊了四十天。"
+ ],
+ "bear": [
+  "旁白",
+  "你记得，在无人看见的地方，上帝曾救过你。"
+ ],
+ "victory": [
+  "旁白",
+  "少年走下山谷，全军看着他。"
+ ],
+ "song": [
+  "旁白",
+  "同一首歌，有人唱着欢喜，有人听出了威胁。"
+ ],
+ "window": [
+  "旁白",
+  "米甲从窗户把你放了下去。"
+ ],
+ "bond": [
+  "旁白",
+  "在旷野之前，有一个人把你的性命看得和自己一样重。"
+ ],
+ "nob": [
+  "旁白",
+  "五个饼。一段没有说全的实情。"
+ ],
+ "cave": [
+  "旁白",
+  "四百个无处可去的人，来到了洞口。"
+ ],
+ "priest": [
+  "旁白",
+  "只有一个人，逃来报信。"
+ ],
+ "keilah": [
+  "旁白",
+  "你救过这座城。如今，它还能保护你吗？"
+ ],
+ "forest": [
+  "旁白",
+  "约拿单来找你，帮你重新倚靠上帝。"
+ ],
+ "hem": [
+  "旁白",
+  "洞里的人，都在等你的决定。"
+ ],
+ "distance": [
+  "旁白",
+  "你走出洞口，向远去的王俯伏。"
+ ],
+ "abbey": [
+  "旁白",
+  "为了一句羞辱，你差点让一家人付出代价。"
+ ],
+ "gift": [
+  "旁白",
+  "亚比该要你想一想，将来做王的那一天。"
+ ],
+ "camp": [
+  "旁白",
+  "这一夜，你又有一次机会。"
+ ],
+ "ziklag": [
+  "旁白",
+  "你寄居在异乡，心里的恐惧仍然没有离开。"
+ ],
+ "smoke": [
+  "旁白",
+  "城烧毁了，家人都不见了。"
+ ],
+ "brook": [
+  "旁白",
+  "两百个人，再也走不动了。"
+ ],
+ "share": [
+  "旁白",
+  "家人都回来了。现在，该怎样分配所得的呢？"
+ ],
+ "lament": [
+  "旁白",
+  "最先传到耳边的，是死讯。"
+ ],
+ "bow": [
+  "旁白",
+  "你把这首哀歌，教给犹大人。"
+ ],
+ "hebron": [
+  "旁白",
+  "路已经打开了。你还愿意求问吗？"
+ ],
+ "rival": [
+  "旁白",
+  "两个王，两个家，漫长的七年。"
+ ],
+ "abner": [
+  "旁白",
+  "城门口，押尼珥倒下了。"
+ ],
+ "tribes": [
+  "旁白",
+  "他们说，我们是你的骨肉。"
+ ],
+ "city": [
+  "旁白",
+  "你终于明白，王位是为谁设立的。"
+ ],
+ "ark": [
+  "旁白",
+  "鼓乐忽然停了下来。"
+ ],
+ "dance": [
+  "旁白",
+  "这一次，约柜进了城。"
+ ],
+ "house": [
+  "旁白",
+  "你想为上帝建一座殿，上帝却先说到你的家。"
+ ],
+ "promise": [
+  "旁白",
+  "你进去，坐在耶和华面前。"
+ ],
+ "justice": [
+  "旁白",
+  "得胜之后，还有一个约定没有忘记。"
+ ],
+ "table": [
+  "旁白",
+  "那个孩子，已经长大了。"
+ ],
+ "insult": [
+  "旁白",
+  "你派去安慰人的使者，蒙羞回来了。"
+ ],
+ "spring": [
+  "旁白",
+  "又到了出征的季节。你留在了城里。"
+ ],
+ "child": [
+  "旁白",
+  "孩子病了。你整夜躺在地上。"
+ ],
+ "wash": [
+  "旁白",
+  "你起来，洗了脸，换了衣裳。"
+ ],
+ "peace": [
+  "旁白",
+  "他们给这个孩子起名，叫所罗门。"
+ ],
+ "tamar": [
+  "旁白",
+  "她的名字，叫她玛。请听她把话说完。"
+ ],
+ "silence": [
+  "旁白",
+  "王听见了。她玛却仍住在哥哥家里。"
+ ],
+ "revenge": [
+  "旁白",
+  "两年过去了，那场筵席终于开始。"
+ ],
+ "kiss": [
+  "旁白",
+  "父亲亲吻了儿子，裂痕却依然存在。"
+ ],
+ "gateSon": [
+  "旁白",
+  "每一个清早，王子都在城门口等人。"
+ ],
+ "flight": [
+  "旁白",
+  "你第二次逃亡。这一次，追你的是儿子。"
+ ],
+ "olives": [
+  "旁白",
+  "你蒙着头，赤脚上山，一路哭泣。"
+ ],
+ "stones": [
+  "旁白",
+  "有人把石头和咒骂，一起掷向你。"
+ ],
+ "river": [
+  "旁白",
+  "在河的另一边，有人替你预备了床铺。"
+ ],
+ "orders": [
+  "旁白",
+  "大家都听见了你对儿子的嘱咐。"
+ ],
+ "son": [
+  "旁白",
+  "城门楼上，你一遍又一遍地喊着儿子的名字。"
+ ],
+ "seatKing": [
+  "旁白",
+  "门外的人，也在等他们的王。"
+ ],
+ "crossing": [
+  "旁白",
+  "有人来求饶，也有人来为自己申辩。"
+ ],
+ "returnKing": [
+  "旁白",
+  "你回到了耶路撒冷，争吵却没有停。"
+ ],
+ "rizpah": [
+  "旁白",
+  "她从收割的时候，一直守到天降下雨来。"
+ ],
+ "water": [
+  "旁白",
+  "你说想喝一口故乡的水。"
+ ],
+ "rock": [
+  "旁白",
+  "到了晚年，你还记得那位救你脱离患难的上帝。"
+ ],
+ "number": [
+  "旁白",
+  "你想知道，这个国家究竟有多少人。"
+ ],
+ "sheep": [
+  "旁白",
+  "又一次，你把百姓叫作羊。"
+ ],
+ "floor": [
+  "旁白",
+  "有人愿意把一切都白白送给你。"
+ ],
+ "stone": [
+  "旁白",
+  "这片土地，后来成了建殿的地方。"
+ ],
+ "cedar": [
+  "旁白",
+  "你收集木料和石头，为别人要做的事预备。"
+ ],
+ "plans": [
+  "旁白",
+  "你把手中的图样，交给儿子。"
+ ],
+ "give": [
+  "旁白",
+  "我们所有的，原是从你而来。"
+ ],
+ "cold": [
+  "旁白",
+  "盖了几层被子，王还是觉得冷。"
+ ],
+ "feast": [
+  "旁白",
+  "王还在世，有人已经在庆祝自己登基。"
+ ],
+ "bath": [
+  "旁白",
+  "王啊，你曾经向我起誓。"
+ ],
+ "mule": [
+  "旁白",
+  "当日，所罗门骑上了父亲的骡子。"
+ ],
+ "soundKing": [
+  "旁白",
+  "两场筵席之间，传来同一阵欢呼。"
+ ],
+ "charge": [
+  "旁白",
+  "现在，你要走世人都要走的路了。"
+ ],
+ "debts": [
+  "旁白",
+  "在最后的嘱咐里，你还记得逃亡时的一顿饭。"
+ ],
+ "rest": [
+  "旁白",
+  "大卫与他的列祖同睡，葬在大卫城。"
+ ],
+ "dawn": [
+  "旁白",
+  "王位传了下去。故事又回到那一片羊群。"
+ ],
+ "bad_bear": [
+  "旁白",
+  "谷中又响起那个人的声音。"
+ ],
+ "bad_hem": [
+  "旁白",
+  "扫罗再也听不到你的回答。"
+ ],
+ "bad_gift": [
+  "旁白",
+  "有些人，连一句话也没有说过。"
+ ],
+ "bad_share": [
+  "旁白",
+  "两百个人，空着手回家了。"
+ ],
+ "bad_hebron": [
+  "旁白",
+  "这封王令，没有人来接。"
+ ],
+ "bad_city": [
+  "旁白",
+  "王所能看见的，只剩下宫墙。"
+ ],
+ "bad_justice": [
+  "旁白",
+  "约拿单的儿子，仍然在远方。"
+ ],
+ "bad_silence": [
+  "旁白",
+  "她玛的声音，消失在记录里。"
+ ],
+ "bad_olives": [
+  "旁白",
+  "你给了众人一个无法兑现的承诺。"
+ ],
+ "bad_seatKing": [
+  "旁白",
+  "城门外，等你的人渐渐散去。"
+ ],
+ "bad_water": [
+  "旁白",
+  "下一次，谁还敢听见你的心愿？"
+ ],
+ "bad_floor": [
+  "旁白",
+  "献上的是你，付代价的却是别人。"
+ ],
+ "bad_cedar": [
+  "旁白",
+  "年轻的儿子，仍然等在门口。"
+ ],
+ "bad_bath": [
+  "旁白",
+  "又一位王子，抢先了一步。"
+ ],
+ "bad_debts": [
+  "旁白",
+  "那些在患难中接待你的人，被遗忘了。"
+ ]
+};
+// A decision has one passing destination. Every other action has a terminal scene.
+// The saved path contains only successful transitions, never an ending.
+const outcomes={},gates={},sequenceByMode={day:[],night:[]}
+function scene(k,fields){Object.assign(scenes[k],fields)}
+function gate(mode,id,question,target,feedback,options){
+ const order=sequenceByMode[mode]
+ order.push(id)
+ gates[id]={mode,num:order.length,target,feedback}
+ scene(id,{question,choices:options.map(([label,k])=>[label,k])})
+}
+function fail(k,pic,title,future,reason,ref,hint,kind='假设推演'){
+ outcomes[k]={pic,title,future,reason,ref,hint,kind,dark:true}
+}
+// 伯利恒
+gate('day','road','怎样带着惧怕完成托付？','town','你听从吩咐，以献祭的名义进城。',[
+ ['带着惧怕，听上帝的吩咐','town'],['先把立新王的秘密告诉长老','fear']])
+fail('fear','gate','风声传到了王宫','你还没见到耶西，扫罗就听到了传言。长老们被叫去问话，城里再没人敢为你领路。','长老本就害怕。提前说出膏王的事，让他们也背上了风险。','撒母耳记上 16:2–5','撒母耳说出顾虑后，上帝先叫他带什么去？')
+scene('town',{body:'你牵着小母牛来到伯利恒。城里的长老们战战兢兢地迎上来。'})
+gate('day','eliab','凭什么决定把油倒在谁头上？','wait','你把手停在了油角上。',[
+ ['看他的身量，就膏立他','guess'],['只要他回答得体，就膏立他','voice'],['等耶和华指明人选','wait']])
+fail('guess','court','油倒在了错的人头上','众人围住以利押，向他道贺。宴席散了，那个还在山上放羊的孩子，始终没有被叫回来。','你把高大的身量当成了拣选的凭据。先知心里的第一反应，也可能错。','撒母耳记上 16:3、6–7','出发前，谁说要指明当膏的人？')
+fail('voice','seat','一句话定了王位','以利押答得漂亮，你当众膏了他。后来耶西提起还有个小儿子，你才发现，自己从未等候指示。','口才可以打动人。一句得体的回答，却不能让你看透他的内心。','撒母耳记上 16:3、7','再读出发时的吩咐。决定人选的权柄交给谁了？')
+gate('day','seven','七人都没有被选中，下一步呢？','absent','你问到了那个不在场的孩子。',[
+ ['问耶西，儿子们都到齐了吗？','absent'],['不再找了，还是从七人中挑一个','again']])
+fail('again','seat','空着的第八个位子','天色渐暗，你只在这七人中挑选。席间无人提起山上的少年，你带来的油也没能用在他身上。','你看遍了到场的人，就以为看遍了耶西所有的儿子。','撒母耳记上 16:10–11','第七个人走过之后，撒母耳向父亲问了什么？')
+scene('meadow',{body:'你是少年大卫。一只小羊落在石坡下，母羊已经走远。你听见山下有人在叫你。'})
+gate('day','meadow','离开前，怎样让小羊跟上羊群？','lamb','你停下来照看落单的小羊。',[
+ ['先去见来人，让小羊自己找路','stray'],['领小羊回到母羊身边','lamb']])
+fail('stray','field','少了一声羊铃','傍晚再数，羊群里少了一只。你提灯回到石坡，四周只有风声。','这只小羊还跟不上母羊。你离开时，没有把它带回去，也没有人接手照看。','诗篇 78:70–72','这段牧场经历是想象。诗人怎样把牧羊和照顾百姓连在一起？','牧场推演')
+scene('lamb',{choices:[['临走前，再数一遍羊','count']]})
+scene('count',{body:'你数了两遍，少了一只。往前几步，石头后露出一双耳朵。这下羊都齐了。',choices:[['去听来人带来的消息','summon']]})
+gate('day','bread','出发前，怎样安顿羊群？','guard','你把羊交给了看守的人。',[
+ ['先赶路，回来再顾羊','leave'],['找到看守的人，再出发','guard']])
+fail('leave','valley','送到了饼，走散了羊','你赶到营地，把饼交给哥哥们。等你回到山坡，羊早已散进几条山谷，父亲正带人四处寻找。','送粮有时限，照管羊群也需要有人接手。你漏掉了出发前的一次交托。','撒母耳记上 17:20','留意「清早起来」和「出发」之间，大卫还做了哪件事？')
+scene('guard',{body:'你到了营地。听见众人呐喊，三个哥哥已经往前去了。'})
+gate('day','challenge','哥哥质问你。怎样按事实回答？','remember','你记起了出发前和进营时的两次交托。',[
+ ['说是父亲催得急，顾不上羊','blame'],['想想羊群和东西分别交给了谁','remember']])
+fail('blame','brother','父亲背上了过错','话传回家中，父亲被说成只顾催你赶路。那位替你看羊的人却知道，事情并非如此。','你急着摆脱质问，反而忘了自己已经安排好看守的人。','撒母耳记上 17:20、22','出发前和进营时，大卫分别把什么交给了别人？')
+gate('day','anger','怎样回应，才不会陷在争执里？','actual','你没有让争执拦住去路。',[
+ ['留下争到哥哥承认他错了','explain'],['问一句，转身继续打听','actual'],['认定哥哥嫉妒我，当众反击','ask']])
+fail('explain','brother','被争辩拖住的脚步','你一次次解释清早的安排，哥哥仍咬定你的动机。周围的人散了，你没能再问清谷中的事。','交代事实有帮助。坚持等哥哥认错才走，却把下一步交给了他的态度。','撒母耳记上 17:29–30','大卫回答了一句，随后把脸转向了谁？')
+fail('ask','brother','两个人都说自己看透了对方','你当众说他嫉妒你。他更加恼怒。旁人只听见兄弟互相指责，再没人谈起谷中的事。','哥哥断定你的动机，你又替他下了判断。经文写出他的怒气，却没有说他嫉妒。','撒母耳记上 16:7、17:28–30','想起伯利恒那句话。谁能看见人的内心？')
+scene('echo',{body:'当你是撒母耳，你曾克制自己，不凭外貌给以利押下结论。今天，说他知道你内心的，正是那个人。'})
+scene('psalm',{body:'还记得石坡上的小羊吗？诗人回望大卫的一生，写到他离开羊圈，去牧养以色列百姓。'})
+scene('end',{body:'你曾等候指示，也曾把羊托付给别人。如今，你和大卫一样，问了一句，便转向旁人。下次你确信自己看透了谁，你还会多问一句什么？'})
+// 王宫
+gate('night','night','怎样弄清拿单为何指向你？','courtNight','你留下来，重听拿单的故事。',[
+ ['让拿单退下，拒绝再听','banish'],['重听故事，对照自己的所为','courtNight'],['派人搜捕故事中的富户','hunt']])
+fail('banish','throne','王宫里只剩下赞同声','拿单走后，大臣们学会了沉默。你再也听不见有人提起乌利亚，也没有面对自己的罪。','你用王的权力让提醒停下。那句指向你的话，便无人再敢说出口。','撒母耳记下 12:7–9、13','拿单指出大卫所行的事后，大卫怎样回答？')
+fail('hunt','nathan','搜遍全城，漏掉了王宫','使者挨家挨户寻找富户。无辜的人被盘问，真正该听判词的人仍坐在王位上。','你把比喻听成了要查办的案子，忽略了拿单刚才指着谁说话。','撒母耳记下 12:5–9','把富人所取的，和大卫从乌利亚那里夺去的放在一起想。')
+gate('night','courtNight','怎样让富人承担夺走小羊的责任？','verdict','你要求富人偿还所夺的。',[
+ ['判他偿还穷人的损失','verdict'],['只让他听听故事，免去赔偿','listen']])
+fail('listen','nathan','富人听完就走了','富人听完小羊怎样睡在穷人怀里，叹了口气便走了。穷人一家失去了小羊，也没得到赔偿。','让富人听见穷人的痛有意义。可是只听故事，代替不了他要承担的责任。','撒母耳记下 12:5–6','大卫提到怜悯，也提到要偿还多少。')
+scene('verdict',{body:'你判富人偿还四倍。拿单却说，那人就是你。你想起了那个黄昏，也想起自己差出去的使者。',choices:[['回到王宫的平顶','roof']]})
+gate('night','roof','此刻怎样停下，不再伤害这个家庭？','stop','你在第二道命令前停了下来。',[
+ ['让使者退下，到此为止','stop'],['动用王权，派人接她来','summons']])
+fail('summons','letter','乌利亚再也没能回家','大卫接来拔示巴。后来她怀孕了。大卫又借一封信安排乌利亚的死，拔示巴为丈夫哀哭。','王明知她是乌利亚的妻子，仍动用权力。此后他又接连下令，伤害了这个家庭。','撒母耳记下 11:3–5、14–17、26–27','经文追责的是大卫。得知她的身份后，他本可以在哪里停下？','经文记载的后果')
+scene('stop',{body:'在这次推演里，你没有派人接她来。换一种情形。假如你已经派人去了，还能收回那道命令吗？',choices:[['假如命令已经传出','send']]})
+gate('night','send','怎样让使者不再去催促她？','recall','你明确收回了命令。',[
+ ['再去一趟，问个明白','repeat'],['不必再去了，收回命令','recall']])
+fail('repeat','throne','门外又响起脚步声','使者第二次站在她门口。他只敢重复王的话。她得面对的，仍是那道没有被收回的命令。','你只是想问个明白，但使者奉的是王命。再次差遣会把压力推到她身上。','撒母耳记下 11:3–4','「她没有来」是推演。回到经文，留意每次差人的主语是谁。')
+scene('recall',{body:'这条假设到此结束。经文中的大卫作了不同的选择。接下来，看看他怎样一次次差人。'})
+scene('record',{title:'回到经文中的那一晚'})
+scene('handoff',{body:'现在，你是乌利亚。王将一封信递到你手中。经文没有说你是否知道信里的内容。',kind:'情境想象'})
+gate('night','handoff','怎样理解乌利亚，才有经文根据？','tents','你回到了乌利亚亲口说过的话。',[
+ ['凭他送信，就断定他知情','judge'],['听听他为何不肯独自回家','tents']])
+fail('judge','letter','一封信成了给他的判词','人们开始说乌利亚早就知道信里的安排。传到最后，连写信的人该负的责任也被推给了送信的人。','把信交给他带去，不能证明他读过信。经文没有交代他是否知情。','撒母耳记下 11:11、14–15','一边是乌利亚亲口说的话，一边是读者才看见的信。')
+scene('tents',{choices:[['读后来传回王宫的消息','news']]})
+scene('hill',{body:'多年以前，你是伯利恒的牧羊少年大卫。母羊在坡上叫个不停。橄榄树下，一只小羊累得站不起来。'})
+gate('night','hill','怎样让这只走不动的小羊归群？','hold','你抱起了走不动的小羊。',[
+ ['抱起它，去找母羊','hold'],['先赶羊群离开，等它自己追上','lost']])
+fail('lost','field','被留在树下的小羊','你带着羊群翻过山坡。天暗下来，母羊仍不停地叫，小羊却已经听不见了。','小羊累得站不起来，跟不上已经走远的羊群。它需要有人把它带回去。','诗篇 78:70–72','这段牧场经历是想象。想想牧人要怎样照看最弱小的一只。','牧场推演')
+scene('hold',{body:'它比你以为的还要轻。你抱着它沿石坡走去，母羊正迎面走来。',choices:[['让小羊听听母羊的声音','hear']]})
+scene('hear',{body:'你把小羊轻轻放下。它竖起耳朵，母羊俯身靠近它。这时山下也有人喊起你的名字。'})
+scene('nightEcho',{body:'拿单说出了那个名字。赫人乌利亚。你夺了他的妻，又借别人的手杀了他。此刻，没有使者能替你回答。'})
+gate('night','nightEcho','轮到你自己回答了。','confess','你承认了自己所行的事。',[
+ ['把责任推给执行命令的人','excuse'],['承认自己得罪了耶和华','confess']])
+fail('excuse','throne','王座前无人认罪','你说这一切是约押的决定。大臣们低下头，王宫恢复了平静。写那封信的人却始终没有承认自己的罪。','执行命令的是约押，写下命令的是你。你把责任交给别人，也避开了悔改。','撒母耳记下 11:14–15、12:9、13','拿单当面责备之后，大卫回答的第一句话，主语是谁？')
+scene('prayer',{body:'回想你怀里那只小羊。后来，这双手递出了一封信。如今，大卫求上帝改变的是什么？'})
+for(const k of Object.keys(outcomes))delete scenes[k]
+
+// The player's last successful checkpoint stays intact while an ending is open.
+let failure=null
+function currentGate(){return gates[path().at(-1)?.id]}
+function choose(i){
+ const s=current(),option=s?.choices?.[i]
+ if(!option||failure)return
+ const [label,id,key,value]=option
+ const gate=currentGate(),here=path().at(-1)
+ if(gate&&gate.target!==id){
+  if(!outcomes[id])throw Error('Missing ending '+id)
+  here.tried=[...new Set([...(here.tried||[]),id])]
+  save(mode,path())
+  failure=id
+  return showEnding(gate,label)
+ }
+ path().push({id,key,value})
+ draw(true)
+}
+function optionsFor(s){
+ const tried=path().at(-1).tried||[]
+ return s.choices.map(([label,id],i)=>{
+  const missed=tried.includes(id),multi=s.choices.length>1
+  const badge=multi?'<b aria-hidden="true">'+(missed?'×':'0'+(i+1))+'</b>':''
+  return btn('go:'+i,badge+'<span>'+label+'</span>'+(missed?'<em>已失败</em>':icon(multi?'right':'arrow')),'pick '+(missed?'missed':multi?'':'solo'))
+ }).join('')
+}
+function stampForDecision(){
+ const total=sequenceByMode[mode].length
+ const gate=currentGate()
+ const prev=gates[path().at(-2)?.id]
+ const tried=path().at(-1).tried?.length
+ const cls=current().end?'complete':gate?'number':prev?'passed':''
+ const title=current().end?'✓ 通过 '+total+' / '+total:gate?(tried?'重新选择':'抉择')+'　'+numberFor(path().at(-1).id)+' / '+total:prev?'✓　选择正确':''
+ return title?'<div class="status '+cls+'" role="status">'+title+'</div>':''
+}
+function showEnding(gate,label){
+ const s=outcomes[failure]
+ const [actor,line]=lines[failure]
+ const num=numberFor(path().at(-1).id)+' / '+sequenceByMode[mode].length
+ game.className='ending night'
+ game.innerHTML='<header><span class="step">抉择　'+num+'</span>'+sound()+'</header>'+
+ '<section class="still '+s.pic+'"><img alt="" src="'+art[s.pic]+'"></section>'+
+ '<section class="finish"><div class="endingTitle"><div class="seal">不良结局</div><span>'+s.kind+'</span></div>'+
+ '<h2 tabindex="-1">'+s.title+'</h2>'+
+ '<div class="yourChoice">你的选择　'+label+'</div>'+
+ '<p>'+s.future+'</p><h3>为什么会这样</h3><p>'+s.reason+'</p>'+
+ '<div class="clue"><small>'+icon('book')+s.ref+'</small><p>'+s.hint+'</p></div>'+
+ btn('retry',icon('back')+'回到上一步，重新选择','retry')+
+ btn('replay',icon('on')+'重听'+actor,'rehear','重听 · '+line)+'</section>'
+ window.scrollTo(0,0)
+ game.querySelector('h2').focus({preventScroll:true})
+ if(ctx){
+  sequence++;stopLine()
+  if(!leads[failure])setMusic('roomScore')
+  mood='room'
+  fx('fail',.57)
+  sayLine(720)
+ }
+}
+function retry(){
+ if(!failure)return
+ failure=null
+ stopLine()
+ draw()
+ const question=game.querySelector('.ask')
+ if(question){question.tabIndex=-1;question.focus({preventScroll:true})}
+}
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)')
+const framing={
+ town:['gate',1.04,54,56],fear:['gate',1.38,72,50],guess:['seat',1.43,38,46],voice:['seat',1.25,60,40],wait:['seat',1.14,39,44],
+ eyes:['court',1.16,46,24],seven:['seat',1.02,50,45],again:['court',1.21,57,35],absent:['seat',1.45,65,46],
+ lamb:['field',1.35,60,62],summon:['cover',1.17,47,43],bread:['valley',1,45,42],leave:['valley',1.38,36,61],
+ guard:['valley',2.24,96,37],anger:['brother',1.28,74,21],ask:['brother',1.25,25,35],explain:['brother',1.2,36,29],
+ stop:['throne',1.22,32,54],send:['throne',1.33,70,45],repeat:['throne',1.49,34,43],record:['throne',1.16,34,60],
+ verdict:['nathan',1.21,31,41],handoff:['letter',1.39,54,55],tents:['uriah',1,50,34],hold:['field',1.32,43,61],
+ hear:['field',1.24,65,62],nightEcho:['nathan',1.27,52,37],prayer:['throne',1.16,47,52]
+}
+const cuts={
+ meadow:['同一日 · 清晨','伯利恒郊野','大卫'],anoint:['众人还在等你','耶西家中','大卫'],
+ guard:['离开羊群之后','以拉谷','大卫'],handoff:['交信的清晨','耶路撒冷','乌利亚'],
+ news:['前线的消息传来','王宫','大卫'],hill:['多年以前','伯利恒郊野','少年大卫'],nightEcho:['回到这一夜','王宫','大卫']
+}
+function direct(s,prior,forward){
+ const id=now(),frame=game.querySelector('.painting'),img=frame.firstElementChild
+ const [,z=1,x=50,y=42]=framing[id]||[]
+ img.style.cssText='--z:'+z+';transform-origin:'+x+'% '+y+'%'
+ const [actor,line]=lines[id]
+ const same=s.say===line||s.verse?.replaceAll('\n','')===line
+ frame.insertAdjacentHTML('beforeend',btn('replay','<span>'+icon('on')+actor+'</span>'+(same?'':'<strong>'+line+'</strong>'),'caption','重听 · '+actor+' · '+line))
+ const card=forward&&!reduce.matches&&cuts[id]
+ if(prior&&forward&&!reduce.matches&&!card){
+  prior.className='depart'
+  frame.insertBefore(prior,frame.querySelector('i'))
+  setTimeout(()=>prior.remove(),530)
+ }
+ if(card){
+  const t=document.createElement('div');t.className='intertitle'
+  t.innerHTML='<small>'+card[0]+'</small><b>'+card[1]+'</b><span>视角　·　'+card[2]+'</span>'
+  game.after(t);busy=true;game.inert=true
+  setTimeout(()=>{t.remove();game.inert=false;busy=false},1460)
+ }
+ scoreScene(card?1080:0)
+}
+
+const lifeText="#valleyLife|以拉谷|大卫|谷|回到那一天\ngiant|giant|四十天的声音|撒上 17:4–11、16、31–33|你说的话传到了扫罗耳中。王叫你来。他看着你，又看向谷地。那位非利士人歌利亚，早晚出来挑战。你说你愿意去，王却嫌你太年轻。|告诉王一件山上的事\nbear|field|只有羊知道的往事|撒上 17:34–37|在父亲的牧场，狮子和熊曾叼走羊羔。你把羊救回来。现在，扫罗在等你解释，你凭什么相信自己能回来。|走向山谷\n?照大卫当时的回答，他把信心放在哪里？|救我脱险的耶和华仍能救我|我从前赢过，这一次也一定赢|你把牧场上的经历讲给王听，王为你祝福。|只剩自己的本事|山谷里又响起挑战声。你的保证越说越响，心里却开始一遍遍比较自己和歌利亚。|记得自己的勇敢，忘了那时是谁搭救你。|读第37节，两次「救」的主语是谁？\nvictory|giant|全地要知道的事|撒上 17:38–54|你脱下不习惯的军装，奉耶和华的名迎向歌利亚。巨人倒下，原本惊惶的人追了出去。你在谷中说过，盼望全地都知道，以色列有上帝。|听城里迎接的歌声\n+从送饼到山谷|耶西叫小儿子给哥哥送食物，带回平安的凭据。重读撒上17:17–20，父亲交给他的差事很小。|如果只读巨人倒下的那一刻，你会错过哪几次交托？\nsong|friends|扫罗听见了数字|撒上 18:1–16|约拿单与你结盟，把外袍给了你。妇女们出来歌唱，唱扫罗的千千，也唱你的万万。扫罗开始盯着你。你仍照常为他弹琴，几次险些丧命。|走进扫罗的家\nwindow|court|窗外的路|撒上 18:17–30、19章|扫罗想借非利士人的手除掉你。女儿米甲爱你，成了你的妻。约拿单曾劝父亲回心转意。如今人已围住房子，米甲从窗户放你下去，你逃到拉玛见撒母耳。|去见王的儿子\nbond|friends|空着的席位|撒上 20章|初一的筵席上，你的座位空着。约拿单为你说话，父亲竟向他发怒，危及他的性命。田野里，你们相拥而哭。分手前，彼此的约也牵挂着将来的儿女。|独自往挪伯去\n+月朔的空位|月朔是新月之日，王设席吃饭。扫罗第一天还想，大卫或许在礼仪上不洁净。第二天他终于问起耶西的儿子。|同一张桌旁，谁在留意一个缺席的人？再记住这个座位。\n#refugeLife|犹大旷野|大卫|逃|离开王家\nnob|gate|有人看见了|撒上 21章|祭司亚希米勒问你为何独自前来。你谎称奉王密令，求五个饼。他把撤下的圣饼给你。扫罗的臣仆多益也在那里。你逃到迦特，因怕被认出，装疯脱身。|进亚杜兰洞\n+圣饼|利未记24:5–9记载摆在上帝面前的饼和祭司的份。耶稣后来也提起大卫饥饿时吃饼的事，见马可福音2:25–28。|读到多益的名字，先别急着翻过去。下一章谁会再提起这里？\ncave|cave|来了一群欠债的人|撒上 22:1–5|先是亲人，接着是受窘迫的、欠债的、心里愁苦的。约四百人聚到你这里，推你做首领。你把父母安顿在摩押，又听先知迦得的话，回到犹大。|听一个逃来的人说话\npriest|cave|我连累了你全家|撒上 22:6–23|多益告密。扫罗下令杀害祭司，侍卫拒绝，多益却杀害了他们，又血洗挪伯。亚比亚他逃来。你承认自己连累了他的全家，请他留下，与你一同避难。|听基伊拉的消息\nkeilah|city|救过的城也要离开|撒上 23:1–13|你两次求问，去解救受困的基伊拉。扫罗听说你进了城。你又求问，得知扫罗会来，城里的人会交出你。你和约六百人离城，扫罗也就没有来。|转进西弗的树林\n+一个没有发生的结果|经文同时写下了求问时的答复和离城后发生的事。「会交出」不等于「已经交出」。|你能分清一个警告和一件已经发生的事吗？\nforest|friends|在树林里坚固你|撒上 23:14–29|扫罗天天找你。找到你的却是约拿单。他鼓励你倚靠上帝，再次与你立约，随后回家。后来扫罗几乎追上你，一名报信人赶来，扫罗才折返。|来到隐基底\nhem|cave|洞里的低语|撒上 24:1–7|扫罗独自进来，没发现洞深处的你。跟随的人低声说，等的就是今天。你悄悄割下王的衣襟，心里已经自责。|等扫罗走出去\n?众人说这是上帝给的机会。你要怎样回应？|拦住众人，让扫罗离开|听从众人，趁机夺取王位|你制止了身边的人，扫罗走出了洞。|洞口再也等不到回答|众人拥你为王。扫罗再没有机会听见你的申辩。以后谁得到机会，也能照你的先例行事。|众人给机会作了解释。大卫却记得扫罗仍是耶和华的受膏者。|读第4节和第6节，说话的人换了，判断也换了。\ndistance|valley|一片衣襟|撒上 24:8–22|你在身后呼唤，俯伏，把那片衣襟举给王看。扫罗叫你我儿大卫，放声大哭。你应许不剪除他的后代。王回家，你仍住在山寨。|传来撒母耳的死讯\n#southLife|迦密山地|大卫|止|撒母耳去世以后\nabbey|abigail|这一回，发怒的是你|撒上 25:1–22|众人为撒母耳哀哭。剪羊毛时，你向富户拿八求些食物。牧人记得你们的保护，拿八却当众羞辱你的使者。你发誓要报复他全家。山路上，他的妻子亚比该迎面赶来。|听她把话说完\n+剪羊毛的好日子|拿八备了像王一样的筵席。仆人说，大卫的人从前昼夜像墙护着他们。这也是仆人为什么急着去找女主人。|你曾放过追杀你的王。为什么一句轻蔑的话，反倒让你听不进劝？\ngift|abigail|将来回想今天|撒上 25:23–42|她带来饼和葡萄干，也请你想象将来作王的日子。到那时，你愿意背着无故流血、亲手报仇的重担吗？|收下礼物\n?怎样让这件事停在山路上？|听她的劝，把众人带回去|收下食物，仍去讨还羞辱|你称颂上帝，也感谢拦阻你的亚比该。后来拿八死去，她成为你的妻子。|王心里的一笔血债|许多年后，王听见有人喊冤，又想起当年那些根本没有辱骂过他的牧人。|拿八的话伤了你。报复却要落在整家人身上。|第33节里，大卫感谢亚比该拦阻了哪两件事？\ncamp|cave|第二次放手|撒上 26章|扫罗又来寻找你。夜里，亚比筛认为可以替你除掉王。你再一次拒绝。天亮前，你站在远处向王喊话。各自上路以后，你的心却越来越怕。|听大卫心里的话\nziklag|valley|在仇敌那里安家|撒上 27–29章|你认定终有一天会死在扫罗手里，投靠迦特王亚吉，住在洗革拉。你向他隐瞒袭击的实情，也杀害了许多人。两军将战，非利士首领坚持把你遣回。此时，扫罗在隐多珥求问交鬼的妇人。|第三天，远远看见家乡\n#ashesLife|洗革拉|大卫|灰|回城的那天\nsmoke|smoke|哭到没有力气|撒上 30:1–10|家烧了，妇女孩子被掳走。同行的人哭到无力，有人迁怒于你。你倚靠耶和华重新得力，叫亚比亚他拿来以弗得，求问以后才出发。|来到比梭溪\nbrook|valley|两百人过不了溪|撒上 30:9–20|六百人中有两百人累得走不动，留下照管物件。田间还有个被主人丢下的埃及奴仆，三天没吃没喝。你们给他水和食物。他恢复力气，带你们找到家人。一个也没少。|回到留守的人那里\nshare|friends|谁有一份|撒上 30:21–31|你上前问候留下的人。同行者中却有人说，他们没跟去，只能领走妻儿。你看见溪边那些原本和你一起出发、却走不动的人。|渡过比梭溪\n?按大卫后来立下的规矩，所得该怎样分？|出发的和看守物件的同分|只分给走完全程的人|你称他们为弟兄，认定所得是耶和华所赐。留守的也有同样一份。|空手回家的两百人|疲惫的人领回家人，空手站在溪边。下次需要有人看守物件时，再没人愿意停下。|你只数走了多远，漏看了留在原地的托付。|第23节先说所得从哪里来，第24节才说怎样分。\n+又一次看守物件|撒上17:22里，少年大卫把东西交给看守物件的人。到了比梭溪，轮到他决定这些人该得什么。|那天若没有人接手东西，少年还能立刻跑到哥哥身边吗？\n#crownLife|希伯仑|大卫|冠|基利波山的消息\nlament|cave|从前追我的人死了|撒上 31章、撒下 1:1–16|扫罗和三个儿子战死，约拿单也在其中。一个亚玛力少年带着王冠前来，自称亲手结束了扫罗的性命。你和众人撕裂衣服，哀哭禁食到晚上。你按他的自述定了他的死罪。|展开哀歌\n+谁在讲扫罗的死|撒上31章由叙述者讲述扫罗怎样死去。撒下1章转到报信者的自述，两处说法有差别。|报信人带来的冠冕能证明哪些事？有哪部分只来自他自己的话？\nbow|friends|为扫罗和约拿单而唱|撒下 1:17–27|你吩咐人把这首哀歌教给犹大人。你记得扫罗曾让以色列女子穿上朱红美衣。唱到约拿单时，歌声从整个以色列收回到一个人。我的兄弟，我为你悲痛。|收起哀歌\nhebron|anointKing|先问两次|撒下 2:1–7|扫罗已死。犹大的城就在前方。多年前，撒母耳已经把油倒在你头上。现在要去哪里？|走进希伯仑\n?翻开新的一章，大卫先做了什么？|求问能否上去，再问往哪座城|凭着当年受膏，直接向全国发号施令|两次求问之后，你前往希伯仑，犹大人膏你作王。|一封无人接领的王令|命令送到了各支派。使者回来时，连众人该去哪里见王都说不清。|受膏的应许没有交代今天要去哪座城。|把第1节里两个问句分开读一遍。\nrival|city|一国两家|撒下 2:8–3:21|押尼珥拥立扫罗之子伊施波设。两家长期争战，约押的弟弟亚撒黑死于押尼珥之手。后来押尼珥转来与你谈和，你要求接回米甲。她的丈夫帕铁一路跟着她哭。|送押尼珥平安离去\nabner|gate|和平止于城门|撒下 3:22–4:12|约押为弟弟报仇，私下杀了押尼珥。你送葬、禁食，承认自己虽已受膏，却难以制住洗鲁雅的儿子们。后来伊施波设在家中被害，你又处死了前来邀功的凶手。|听众支派的长老说话\ntribes|anointKing|第三次受膏|撒下 5:1–5|各支派来到希伯仑。他们说起彼此的骨肉之亲，说起扫罗在位时你怎样带领他们，也说起耶和华要你牧养以色列。你与长老立约，他们膏你作全以色列的王。|往耶路撒冷去\n+三次膏立|撒上16:13在兄长中受膏。撒下2:4犹大人膏大卫。撒下5:3以色列的长老膏他。大卫三十岁作王，先在希伯仑作王七年半。|第一回到第三回，哪些人终于在场了？\n#zionLife|耶路撒冷|大卫|城|众支派立约以后\ncity|city|为谁坚立这国|撒下 5:6–25|你取得锡安的保障，称它为大卫城。推罗王送来香柏木和工匠，为你建造宫殿。你这才看清耶和华使你国度兴盛的缘故。非利士人两次来犯，你两次求问，得到不同答复。|预备迎接约柜\n?第12节把王位的兴盛和谁连在一起？|上帝的百姓以色列|只为了叫大卫一家享受尊荣|你看见王位背后受托付的百姓。|宫墙之内|香柏木的宫殿一年比一年华美。来向王陈情的人却越来越难见到他。|把百姓从这节经文里删去，兴盛就成了王一家的私产。|留意「为了」之后的人。\nark|gate|停下来的队伍|撒下 6:1–11、代上 13章|新车载着约柜。牛失前蹄，乌撒伸手扶柜，当场死去。你先发怒，随后惧怕，将约柜安放在俄别以东家。三个月过去，传来的消息却是那家蒙了福。|再一次预备上路\n+谁来抬约柜|约柜与以色列人敬拜上帝的历史相连。代上15:2、12–15补充了大卫后来告诉利未人的话，以及他们怎样用肩抬柜。|听到第一次的鼓乐，你有没有留意约柜下面是什么？\ndance|city|窗里窗外|撒下 6:12–23、代上 15–16章|这次有人抬柜。你穿着细麻布的以弗得，尽力跳舞，又分给每人食物。窗内，米甲看着你，心里轻视你。回家要给家人祝福的王，与妻子说了刺人的话。|夜里，向拿单说出心愿\nhouse|throne|谁为谁建家|撒下 7:1–17|你住香柏木宫，约柜却在帐幕里。拿单起初赞同你建殿。当夜，上帝却差他带回另一句话。上帝从羊群中领你出来，要为你建立家室。将来为他名建殿的，是你的后裔。|独自进去坐下\n+一个「家」字|这一章把宫室、殿宇和延续的王朝写在一起。希伯来语的「家」可以指房屋，也可以指一家及其后代。|第2节和第11节，提出建造的人和领受的人怎样交换了位置？\npromise|throne|我是谁呢|撒下 7:18–29|你进去，坐在耶和华面前。一个从伯利恒走来的人，望着自己的家，问上帝，自己是谁，家又算什么，竟被领到这里。祷告的末尾，你把刚听见的应许带回到上帝面前。|回到百姓中间\njustice|city|还剩下谁|撒下 8章、9:1–5|周围诸国战败，摩押人中有许多人被处死。经文也记下你为百姓施行公平公义。一天，你问起扫罗家还有谁在。洗巴说，约拿单有个儿子，住在罗底巴，双脚有残疾。|派人去接他\n?约拿单已经不在。怎样守当年田野里的约？|把恩情延续到他留下的家人|让约随约拿单一起安葬|你仍记得与约拿单彼此指着后代起的誓。|桌旁空下的位置|旧友的名字年年出现在哀歌里，他的儿子却始终没有等到王的使者。|你只记得两人的情谊，忘记了约里还有两家的子孙。|对照撒上20:14–17、42和撒下9:1。\ntable|table|王席上多了一个人|撒下 4:4、9:6–13|扫罗死讯传来时，米非波设才五岁，乳母带他逃难时他跌伤了。如今他俯伏在你面前。你叫他不要怕，把扫罗的田地归还给他。他常与你同席，如同王的儿子。|另一位君王离世了\n+两张桌子|撒上20章，约拿单替空着座位的大卫说话。撒下9章，「同席吃饭」一再出现。|几十年间，谁从桌旁消失了？谁被邀请坐了下来？\ninsult|gate|留在耶利哥的人|撒下 10章|你派人吊唁亚扪王。新王哈嫩听信猜疑，羞辱了使者。你派人迎接，叫他们留在耶利哥，等胡须长好再回来。两国随后交战，亚兰人也卷进来。|等到来年\nspring|city|王留在城里|撒下 11:1、12:1–7|约押和众人去了拉巴，你留在耶路撒冷。接下来，先听一段发生在后来的对话。拿单走进王宫，讲起一个富户和一只小羊。等他讲完，再回看这个黄昏。|进入倒叙 · 拿单面前\n#lossLife|王宫|大卫|哀|回到拿单离去以后\nchild|throne|地上的七天|撒下 12:10–18|拿单宣告你的罪得了赦免，也说灾祸将从家中兴起。拔示巴生的孩子病重。你禁食，整夜躺在地上。第七天，孩子死了，臣仆却不敢告诉你。|看见他们彼此低声说话\nwash|throne|摆饭吧|撒下 12:19–23|你问明死讯，便起来沐浴、更衣，进耶和华的殿敬拜，回家吃饭。臣仆不懂。你说，孩子还活着的时候，也许上帝会施恩。如今我会往他那里去，他却不能回到我这里。|回到拔示巴身边\n+不要替别人的苦难下判词|这里记的是拿单向大卫所说的特定话语。约翰福音9:1–3中，人追问另一个家庭是谁犯了罪，耶稣没有接受他们给出的两种归因。|面对失去孩子的家庭，我们能怎样陪伴他们？\npeace|city|第二个名字|撒下 12:24–31|你安慰妻子拔示巴。她又生下一个儿子，名叫所罗门。耶和华爱他，借拿单给他另一个名字，耶底底亚。约押从拉巴传来消息。你去到军中，攻取那城，随后返回耶路撒冷。|走近王家的儿女\n#householdLife|王家|旁观者|裂|多年以后 · 涉及性暴力\ntamar|tamar|她说了不|撒下 13:1–19|王子暗嫩假装生病。大卫让女儿她玛去为他做饼。暗嫩遣走旁人。她玛清清楚楚地拒绝，恳求他不要做这样的恶事。他仍强暴了她，又命人将她赶出去。她撕裂彩衣，蒙灰，边走边哭。|听见门外的哭声\n+她玛的声音|她玛两次开口阻止暗嫩，第一次在他伤害她之前，第二次在他要赶走她的时候。她的拒绝清楚，施害的责任在暗嫩。|读这个家后来的争斗时，你还记得最先在门外哭的人吗？\nsilence|tamar|王听见了|撒下 13:20–23|她玛住进亲哥哥押沙龙家里，孤单凄凉。大卫听见这事，十分愤怒。押沙龙不再同暗嫩说话。经文随即让两年的时间过去。|两年后的剪羊毛节\n?如果为她玛记下这段经历，哪一句有经文依据？|王动了怒，叙事没有写他怎样为她伸冤|王既然发怒，就已经为她讨回公道|你没有把愤怒当成她已经得到公道的证据。|被改写的证词|记录以「公道已还」收尾。后来的人读到这里，便以为她已安然回家。|替经文补上一个圆满收场，掩盖了她玛仍然孤单的处境。|第20节写她在哪里，第21节写王的反应。哪一节写了判决？\nrevenge|prince|王的众子都死了吗？|撒下 13:23–39|押沙龙设宴，命人杀了暗嫩。传到王耳中的却是众子都死了。直到其余王子哭着回来，大卫才听清消息。押沙龙逃到外祖父那里，在基述一住三年。|约押请来一位妇人\nkiss|prince|回家又等了两年|撒下 14章|提哥亚的妇人照约押的安排，讲了两个儿子的故事。王准押沙龙回城，却不见他。又过两年，押沙龙放火烧了约押的田，终于见到父亲。王亲吻了他。|清早，去往城门\ngateSon|prince|谁肯听你的案子|撒下 15:1–12|每天，押沙龙拦住求王审断的人，问家乡，夸他们有理，说王没有派人来听。他伸手扶住要下拜的人，亲吻他们。他赢得许多人的心，随后往希伯仑去，自立为王。|回到大卫的视角\n+城门口的亲吻|申命记21:19和路得记4:1–11都写到长老在城门处理公共事务。这里押沙龙站在通往城门的路旁，接触来求审判的人。|上一章父亲亲吻儿子。这一章，儿子又去亲吻谁？\n#escapeLife|橄榄山|大卫|泪|离开自己的城\nflight|olives|异乡来的同行者|撒下 15:13–23|你带着家人和臣仆出城，留下十个妃嫔看守宫室。你劝刚来寄居的迦特人以太回去。他却愿意无论生死都跟随。众人一边哭，一边过了汲沦溪。|看见祭司抬来了约柜\nolives|olives|把约柜送回去|撒下 15:24–37|撒督和利未人把约柜抬到城外。面前是旷野，背后是你亲自迎约柜进去的那座城。倘若此后再也看不见它呢？|蒙头赤脚，继续上山\n?大卫怎样把自己的归途交给上帝？|请祭司送回约柜，任凭上帝决定归期|把约柜扣在身边，宣称一定会赢|你让撒督回城。上山时听说亚希多弗倒向押沙龙，你祷告，又请户筛返回城里。|带得走的保证|流亡的人都在问，既然约柜在这里，为什么还得继续走？你给了一个自己不能兑现的承诺。|大卫承认能否回来要看耶和华的心意，谁也不能用约柜替他作保证。|把第25和26节连着读，哪两种结果大卫都愿意接受？\nstones|olives|路边的两种声音|撒下 16章|洗巴送来食物，说米非波设另有图谋。你当即把产业给他。示每一路咒骂，你却不许亚比筛杀他。城里，押沙龙公开侵犯了你留下的妃嫔。你当年在宫中暗做的事，如今让人想起拿单的警告。|赶往约旦河\nriver|valley|床、盆和豆子|撒下 17章|户筛的建议被采纳。两名送信的青年一度藏在井里，终于赶上你。天亮时，众人已过了约旦河。亚希多弗见计谋落空，自尽身亡。到了玛哈念，朔比、玛吉和巴西莱送来床铺、器皿和食物。|记住这些人的名字\n+名单里的熟人|撒下9:4记载米非波设住在罗底巴亚米利的儿子玛吉家里。现在同一个名字又出现在送物资的人中。|从前接待过扫罗后人的那家人，今天为谁预备床铺？\norders|gate|请宽待那少年|撒下 18:1–18|你留在城门，众军从面前经过。你当众嘱咐约押等人，为你的缘故宽待押沙龙。后来押沙龙的头卡在树枝间。有个听过王命的人不肯伤他。约押却带头杀了他。|等候报信的人\nson|grief|我儿，我儿|撒下 18:19–19:4|报信的人先说你得胜了。你只问了一句，那少年平安吗？等你听懂回答，便上城门楼痛哭，恨不得替儿子死。城里的人听见哭声，胜利的队伍悄悄进城，像打了败仗。|听约押走进来\nseatKing|grief|门外还有活着的人|撒下 19:5–8|约押的话很重。他说，那些保全你一家性命的人，今天却都蒙了羞。儿子已经死去。门外，跟你走过旷野的人正在等你。|下楼\n?照经文，悲痛中的王下一步做了什么？|仍在哀痛中，起身坐到城门口|一直闭门，任众人悄悄散去|王在城门就座的消息传开，众人重新来到你面前。|静下来的城门|夜深了。没有人知道你还愿不愿意见他们。一路护送你的人陆续各自回家。|约押警告再不出去就有人离开。这是他担心的未来，悲伤本身并没有错。|第8节只写王起身坐下，有没有写他从此不再悲伤？\n#backLife|约旦河|大卫|还|百姓迎王回来\ncrossing|valley|迟来的另一份证词|撒下 19:9–40|你赦免了示每。米非波设来迎接你，从你离城起他就没修脚、整理胡须或洗衣。他说洗巴骗了他。你让他们平分田产，他却说只要王平安回来，田产可以全给洗巴。八十岁的巴西莱送你过河，辞谢了王席。|听河岸两边的争论\n+匆忙作出的判决|在撒下16:1–4，只有洗巴说话，王就给了他田产。这里才听见另一方。叙述没有安排一场查清全部事实的审讯。|你在逃亡途中最需要的物资，是否影响了你听第一份证词的方式？\nreturnKing|city|留下的十个人呢？|撒下 19:41–20:26|犹大人与其余支派争论谁更有份于王。示巴趁势反叛，约押杀了亚玛撒。围城时，一位智慧妇人出面，城因交出示巴而保全。宫里，那十个被留下的妃嫔受供养，却被隔离，终身如同寡居。|翻开卷末的几段往事\n#echoLife|往事拾遗|大卫|忆|撒母耳记末章 · 回望\nrizpah|valley|利斯巴等到下雨|撒下 21:1–14|这几段往事未必按发生先后排列。连年饥荒，扫罗家违背与基遍人的誓约、流人血的事被追究。你交出扫罗家七人，他们被处死。利斯巴张开麻布，昼夜守着遗体，不让飞鸟野兽靠近。|消息传到王那里\n+王后来做的事|王听见利斯巴所做的，就接回扫罗和约拿单的骸骨，也收殓了那七人的骸骨，一同安葬在扫罗父亲的墓里。参约书亚记9章。|如果只记住饥荒怎样结束，会漏掉哪一位母亲漫长的守候？\nwater|field|伯利恒井里的水|撒下 21:15–22、23:8–39|你也曾在战场疲倦，被亚比筛救下。又有一回，你怀念家乡城门旁的井。三位勇士冒着生命危险把水带回来。你捧着这碗水，想起他们为这一口水冒了多大的险。|再读勇士的名单\n?这碗水，大卫最后怎样处置？|倾倒在耶和华面前|当作王应得的服侍喝下|你把水献在耶和华面前。读到勇士名单最后一行，又见赫人乌利亚。|第二碗水|你说这是王该得的。从此你每一次随口说想念什么，身旁的人都得掂量要付出多大代价。|大卫看这水如同冒死者的血，不能把别人的性命当作自己的享受。|撒下23:15–17，王起初想的是井，后来想到的是谁？\nrock|field|雨后的嫩草|撒下 22章、23:1–7|在获救的歌里，你称耶和华为磐石，为避难所。在题作大卫末后之言的诗中，你写到公义、敬畏上帝的治理，像无云清晨的日光，像雨后从地里长出的嫩草。想一想，你一生中哪件事让人得过这样的荫庇？|读撒母耳记最后一章\n#floorLife|耶路撒冷|大卫|坛|数点百姓的往事\nnumber|city|数完以后|撒下 24:1–17、代上 21:1–17|约押曾提出异议，你仍坚持数点百姓。等到数目报上来，你心中自责，向上帝认罪。先知迦得带来三种灾祸的选择。你愿落在耶和华手中，因他有丰盛的怜悯。瘟疫临到，七万人死去。|看见受苦的百姓\n+两卷书的起笔|撒下24:1从耶和华向以色列发怒写起。代上21:1写撒但起来攻击以色列。两处都记大卫认罪。经文没有把这次过犯简单归结为某一种心理。|读两卷书的第一节，再读大卫自己的话。有哪些问题仍让你困惑？\nsheep|floor|这些羊做了什么|撒下 24:16–19|在耶布斯人亚劳拿的禾场旁，灾祸止住了。你说，犯罪的是我，这些羊做了什么？你愿责罚临到自己和父家。那天，迦得叫你上去筑坛。|上到禾场\nfloor|floor|我必按价值买下|撒下 24:20–25|亚劳拿看见你来了，俯伏在地。他愿意把牛、打粮的器具和木料都给你。连献祭所需的东西都有人预备了。你还需要付什么呢？|在这里筑坛\n?大卫怎样回应这份慷慨？|付价买下禾场和牛|让亚劳拿承担全部代价|你不愿把自己白白得来的献给耶和华。你筑坛献祭，上帝垂听了为这地所求的。|记在别人账上的献礼|祭坛上有了你的献礼，失去禾场和耕牛的却只有亚劳拿。|接受礼物本身未必有错。这里大卫坚持亲自承担献上的代价。|第24节里，大卫不肯献上的是什么？\nstone|floor|禾场的后来|代上 21:18–22:1、代下 3:1|历代志称禾场主人为阿珥楠。你认定这里要作耶和华的殿址。经卷再翻过几页，所罗门就在耶路撒冷的摩利亚山，在这片禾场上开工建殿。|回到尚未建殿的岁月\n+打谷的地方|路得记3章也有禾场。路得与波阿斯的家谱一路写到耶西和大卫，见路得记4:13–22。两段故事里的禾场并非同一地点。|想一想，一个以伯利恒小家庭开始的故事，怎样走到了这里？\n#templeLife|耶路撒冷|大卫|殿|历代志里的晚年\ncedar|city|我不能建的殿|代上 22章、28:1–10|你告诉所罗门，自己经历许多战争，流了许多人的血。上帝选择在太平中作王的儿子建殿。儿子还年轻，你已预备石料、铁、铜和香柏木，又嘱咐众首领帮助他。|召集各家首领\n?心愿要由儿子完成，父亲还能怎样参与？|把材料和能帮他的工匠预备好|赶在他之前，亲自把殿建成|你把多年积累的资源留给接手的人。|迟迟交不出去的工地|儿子带着工匠来了，却只能等在门口。父亲始终舍不得把这件事托付给他。|你听见了建殿的应许，漏听了被指名要做这件事的人。|读代上22:7–10、14–16，父亲和儿子各自承担了什么？\nplans|old|图样之外的人|代上 23–28章|利未人、祭司、歌唱的、守门的、管理库房的，各有职分。你把殿的图样交给所罗门，也把这些同工指给他看。你要儿子认识父亲所事奉的上帝，甘心寻求他，勇敢去做。|站到会众面前\ngive|old|我们是客旅|代上 29:1–22|你从自己的积蓄拿出金银，首领也甘心献上。百姓欢喜。你却在众人面前祷告，承认所献的本来就从上帝而来。人在世上像客旅，日子像影儿。你又为所罗门求一颗完整归向上帝的心。|翻开列王纪的开篇\n+两卷书，两种目光|代上23:1、29:22写所罗门被立，又写会众再次拥立他。列王纪上1章从王年老、继位尚有争议写起。此处换卷重看晚年。|读完公开的祷告，再看王的寝室。两处各有谁在说话？\n#lastLife|王的寝室|旁观者|暮|列王纪上 · 另看晚年\ncold|old|再多的被也不暖|王上 1:1–4|那位曾经在山谷里奔跑的少年，如今盖了被子还是冷。臣仆从以色列境内找来书念女子亚比煞，照料年迈的大卫。经文特意交代，王没有与她同房。门外，另一个儿子开始行动。|去看城外的筵席\nfeast|gate|没有收到邀请的人|王上 1:5–10|亚多尼雅是押沙龙之后出生的儿子。他自称要作王，得到约押和祭司亚比亚他支持。他摆席请众王子和臣仆，唯独没请所罗门、先知拿单、比拿雅和王的勇士。父亲向来没有责问过他的行为。|拿单去找拔示巴\n+又一次备下车马|王上1:5–6和撒下15:1都写到车马和在前面奔跑的五十人。两个儿子还没正式登基，就先让人看见了王的排场。|记得押沙龙在城门旁等人吗？这一次谁能让父亲及时听见？\nbath|throne|王还没有开口|王上 1:11–31|拔示巴来到床前，提醒你曾起誓让所罗门接续王位。若再沉默，你死后，她和儿子恐被当成罪人。她的话还没有说完，拿单也到了。他问，王果真命亚多尼雅继位了吗？|叫拔示巴再进来\n?现在你是大卫。怎样使众人知道你的决定？|今日履行誓言，吩咐臣仆公开膏立所罗门|私下安慰拔示巴，等筵席散了再说|你指着那位救你脱离一切患难的耶和华起誓，今天就要办成。|筵席变成了朝廷|客人们从宴席回城，逢人便称亚多尼雅为王。母子二人只有一句无法向众人证实的安慰。|王曾经私下起誓，如今另一个人已公开自立。再次私下许诺仍然留下争议。|第30节有个时间词。王给这件事定在哪一天？\n#heirLife|基训|大卫|立|就在那一天\nmule|mule|让他骑我的骡子|王上 1:32–40|你召来祭司撒督、先知拿单和比拿雅。他们带所罗门骑着你的骡子下到基训。撒督从帐幕中取出盛油的角，膏立他。号声响了，百姓跟在新王身后，吹笛欢呼。|听欢呼声传到另一席\n+角里的油又出现了|在伯利恒，撒母耳带着盛油的角来找耶西的儿子。如今撒督也拿着角，站在那位牧羊人的儿子面前。参撒上16:1、13。|当年谁等在席外？今天又是谁没有被请去赴席？\nsoundKing|old|床上的敬拜|王上 1:41–53|亚多尼雅的客人听见消息，惊惶散去。他抓住祭坛的角求保命，所罗门叫他回家。臣仆来向你祝贺，愿儿子的国位比你的更大。你在床上下拜，感谢上帝让你亲眼看见继位的人。|单独嘱咐所罗门\n#restLife|大卫城|大卫|终|离世的日子近了\ncharge|old|你要刚强|王上 2:1–4|你告诉儿子，自己要走世人都要走的路了。你嘱咐他刚强，作大丈夫，遵行耶和华的道，守摩西律法所写的诫命。你说起上帝当年对你家的应许，也说到子孙该怎样在他面前行走。|听完没有说完的话\n+王也要听的话|申命记17:18–20说王要一生诵读律法，免得心高气傲，轻看弟兄。请再读撒下7章的应许和王上2:4的嘱咐。|你会把大卫一生中的哪一个夜晚，讲给即将作王的人听？\ndebts|table|留一个吃饭的座位|王上 2:5–9|遗言里还有难解的话。你提起约押在太平时流的血，要儿子按智慧处置他。你也要他追究你曾起誓不杀的示每。两段交代之间，夹着一件小事。巴西莱的儿子们，应该常在王席上吃饭。|再想一次约旦河\n?大卫亲口说，为什么要让这一家人同席？|逃避押沙龙时，他们曾迎接帮助我|他们在我登基那天最先送来了王冠|你仍记得，逃亡路上有人见你饥渴疲乏，给你送来吃的。|王桌旁少了一家人|所罗门只去查登基那天的礼单。约旦河边送来床铺和粮食的人家，从此无人再提。|你把恩情记在荣耀的日子里，却漏掉了王最狼狈的那一程。|把王上2:7和撒下17:27–29放在一起读。\n+一份不容易读的遗言|撒下19:23写王向示每起誓。王上2:8–9又记下他给儿子的嘱咐。经文保留了两段话，我们也把它们留在这里。|你怎样理解这个既记恩、又把旧怨交给下一代的父亲？\nrest|sunset|大卫与列祖同睡|王上 2:10–12、代上 29:26–30|大卫去世，葬在大卫城。他作以色列的王共四十年，在希伯仑七年，在耶路撒冷三十三年。所罗门坐在父亲的王位上，国位坚立。历代志回望大卫，说他年纪老迈，日子满足，享有丰富和尊荣。|合上王的史册\n+七年还是七年半|列王纪上2:11和历代志上29:27记七年，撒母耳记下5:5记七年零六个月。这里随列王纪记述在位总年数，同时保留较细的记法。|一部王的历史可以用两个数字说完。哪些人的名字却值得你再念一遍？\ndawn|sunset|归天家|诗篇 78:70–72 · 终章默想|合上书，再回到伯利恒。众人等着入席，最小的儿子还在看羊。后来，他曾护住别人，也曾夺走别人所爱的。再听他在禾场的那句恳求。那些羊做了什么呢？如果今天有人交在你手中，你盼望自己怎样待他？|\n";
+const openings={day:'road',valley:'giant',king:'lament',night:'night',family:'child',late:'cedar'}
+const titles={day:'全篇 · 从伯利恒出发',valley:'以拉谷 · 流亡岁月',king:'希伯仑 · 牧养百姓',night:'倒叙 · 王宫之夜',family:'王家 · 父与子',late:'晚年 · 交棒与归家'}
+const newPages=[]
+{
+ let chapter,intro,page
+ for(const line of lifeText.trim().split(/\r?\n/)){
+  if(!line.trim())continue
+  const cols=line.slice(1).split('|')
+  if(line[0]==='#'){
+   const [id,where,who,seal,time]=cols
+   chapter=id;parts[id]=[where,who,seal];intro=[time,where,who]
+  }else if(line[0]==='+'){
+   const [title,text,ask]=cols
+   page.note='life_'+page.id;notes[page.note]=[title,page.ref,text,ask]
+  }else if(line[0]==='?')page.test=cols
+  else{
+   const [id,pic,title,ref,body,next]=line.split('|')
+   if(scenes[id]||!body)throw Error('Invalid page '+id)
+   page={id,part:chapter,pic,title,ref,body,next,dark:'cave throne old grief tamar smoke'.split(' ').includes(pic)}
+   if(intro){cuts[id]=intro;intro=null}
+   if(newPages.at(-1)?.pic===pic)framing[id]=[pic,1.15,47,36]
+   scenes[id]=page;newPages.push(page)
+  }
+ }
+ let index=0
+ for(const [i,p] of newPages.entries()){
+  const id=p.id,target=id==='spring'?'night':newPages[i+1]?.id
+  if(id==='dawn'){p.end=true;p.kind='终章默想';continue}
+  if(!target)throw Error('No target for '+id)
+  if(!p.test){p.choices=[[p.next,target]];continue}
+  const [question,right,wrong,feedback,title,future,why,hint]=p.test
+  if(!hint)throw Error('Missing clue '+id)
+  const key='bad_'+id,options=[[right,target],[wrong,key]]
+  if([0,3,5,6,9,11,12,14].includes(index++))options.reverse()
+  gate('day',id,question,target,feedback,options)
+  fail(key,p.pic,title,future,why,p.ref,hint)
+ }
+}
+parts.after[2]='思';parts.prayer[2]='省'
+scene('end',{end:false,ref:'撒上 17:29–32',choices:[['回到以拉谷，去见扫罗','giant']]})
+scene('last',{end:false,ref:'诗篇 78:70–72',choices:[['回到王宫，面对那七天','child']]})
+scene('news',{body:scenes.news.body+'哀期过后，大卫接她进宫为妻，她生下一个儿子。耶和华看大卫所行的为恶。'})
+scene('peace',{choices:[['走近王家 · 下幕涉及性暴力','tamar']]})
+scene('bath',{part:'answerKing'})
+parts.answerKing=['王的寝室','大卫','誓']
+scene('dawn',{ref:'诗篇 78:70–72'})
+scene('rest',{kind:'据经文改编'})
+cuts.night=['倒叙 · 先知来访','王宫之夜','大卫']
+cuts.bath=['拔示巴与拿单求见','王的寝室','大卫']
+cuts.stone=['后来 · 所罗门作王','摩利亚山','回望']
+function route(from){
+ const ids=[]
+ while(from){
+  const s=scenes[from]
+  if(!s||ids.includes(from))throw Error('Broken transition '+from)
+  ids.push(from)
+  if(s.end)break
+  from=gates[from]?.target||s.choices[0][1]
+ }
+ if(ids.at(-1)!=='dawn')throw Error('Missing finale')
+ return ids
+}
+for(const [key,from] of Object.entries(openings))sequenceByMode[key]=route(from).filter(id=>gates[id])
+function numberFor(id){return sequenceByMode[mode].indexOf(id)+1}
+function chapters(){
+ popup('选择起点','<p>从伯利恒开始可以走完全篇。其他入口从所选段落接着走到终章，各自保存进度。</p>'+Object.keys(openings).map(k=>btn('open:'+k,'<span>'+titles[k]+'<small>'+(paths[k].length?(scenes[paths[k].at(-1).id].end?'已读完':('已读至 '+(scenes[paths[k].at(-1).id].title||parts[scenes[paths[k].at(-1).id].part][0]))):sequenceByMode[k].length+' 次抉择')+'</small></span>'+icon('right'),'list')).join('')+'<p class="credit">王家篇涉及丧子、性暴力与家庭创伤。情境推演属于创作。终章「归天家」是信仰默想。</p>')
+}
+for(const [id,title,ref,text,question] of [
+ ['window','夜里和清晨','诗篇 59 题注、6、16','诗题提起有人窥探大卫房屋的那一夜。第6节写仇敌傍晚绕城，第16节把时间推到清晨，那时诗人要歌唱上帝的慈爱。','一扇窗里，除了屋外的脚步，你还能听见什么？'],
+ ['hem','洞里的祈祷','诗篇 57 题注、1、7–8','诗题说大卫逃避扫罗，藏在洞中，没有标出哪一个洞。诗人求在上帝翅膀的荫下避难，又说要唤醒黎明。','洞口有人说机会来了。假如先听完这首诗，你会怎样听那句话？'],
+ ['flight','逃亡者的睡眠','诗篇 3 题注、1–5','诗题点名了押沙龙。诗人先看见仇敌增多，后来却写自己躺下、睡着、醒来，因为耶和华扶持他。','在王城里，盖几床被子也会冷。在旷野里，什么让人可以睡着？'],
+ ['dawn','谁是牧人','诗篇 23:1、78:70–72','一首诗称大卫为牧养百姓的人。另一首署名大卫的诗，把自己放在羊的位置。诗题没有给出创作年龄。','当你习惯了照顾别人，还记得自己也需要牧人吗？']
+]){
+ const note='listen_'+id
+ notes[note]=[title,ref,text,question];scenes[id].note=note
+}
+scene('promise',{verse:'主耶和华啊，我是谁？\n我的家算什么？',ref:'撒下 7:18 · 和合本节选',body:'你进去，坐在耶和华面前。话说到最后，你把刚听见的应许带回到上帝面前，求他照着所说的坚立你的家。'})
+scene('give',{verse:'因为万物都从你而来，\n我们把从你而得的献给你。',ref:'代上 29:14 · 和合本节选',body:'你从积蓄中拿出金银，首领也甘心献上。百姓欢喜。你却在众人面前祷告，人在世上像客旅，日子像影儿。你又为所罗门求一颗完整归向上帝的心。'})
+scene('charge',{verse:'我现在要走世人必走的路。',ref:'王上 2:2 · 和合本节选',body:'你嘱咐儿子刚强，作大丈夫，遵行耶和华的道，守摩西律法所写的诫命。你说起上帝当年对你家的应许，也说到子孙该怎样在他面前行走。'})
+gates.share.feedback='「上阵的得多少，看守器具的也得多少」你让他们同分。（撒上 30:24 · 和合本节选）'
+
+parts.farewell=['大卫城','叙述者','终']
+parts.reflect=['伯利恒','读者','思']
+scene('rest',{part:'farewell'});scene('dawn',{part:'reflect'})
+scene('stop',{kind:'假设推演'})
+scene('recall',{kind:'推演结束'})
+scene('rest',{choices:[['回望伯利恒 · 终章默想','dawn']]})
+
+const game=document.getElementById('game'), sheet=document.getElementById('sheet')
+const icons={
+ book:'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
+ left:'m14 5-7 7 7 7', right:'m9 5 7 7-7 7', arrow:'M2 12h20m-6-5 6 5-6 5',
+ back:'M4 9h10a6 6 0 1 1 0 12h-3M9 4 4 9l5 5', close:'m5 5 14 14M19 5 5 19',
+ off:'M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6', on:'M3 9h4l5-5v16l-5-5H3zM16 9q3 3 0 6M19 5q6 7 0 14',
+ moon:'M20.5 15A9 9 0 0 1 9 3.5 9 9 0 1 0 20.5 15Z M17 4v5m-2.5-2.5h5',
+ menu:'M3 6h18M3 12h13M3 18h18',sun:'M6 12a6 6 0 1 0 12 0 6 6 0 1 0-12 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2'
+}
+function icon(k){return '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[k]+'"/></svg>'}
+function btn(act,label,cls='',aria=''){return '<button type="button" data-act="'+act+'" class="'+cls+'" '+(aria?'aria-label="'+aria+'" title="'+aria+'"':'')+'>'+label+'</button>'}
+function get(key,fallback){try{return JSON.parse(localStorage.getItem('davidLife1:'+key))??fallback}catch{return fallback}}
+function save(key,v){try{localStorage.setItem('davidLife1:'+key,JSON.stringify(v))}catch{}}
+let mode=[location.hash.slice(1),get('last','day'),'day'].find(k=>Object.hasOwn(openings,k))
+let paths={},atHome=true,busy=false
+for(const k in openings){
+ const path=get(k,[])
+ paths[k]=(Array.isArray(path)&&path.every((s,i)=>scenes[s.id]&&(i===0?s.id===openings[k]:(gates[path[i-1].id]?.target===s.id||(!gates[path[i-1].id]&&scenes[path[i-1].id].choices?.some(c=>c[1]===s.id))))))?path:[]
+}
+const path=()=>paths[mode], now=()=>failure||path().at(-1)?.id, current=()=>scenes[now()]||outcomes[now()]
+function memory(){const m={};for(const x of path())if(x.key)m[x.key]=x.value;return m}
+function paint(key){return '<div class="painting '+key+'"><img alt="" src="'+art[key]+'"><i></i></div>'}
+const ornament='<span class="orn" aria-hidden="true"><i></i></span>'
+function home(){
+ atHome=true;silence()
+ let n=mode==='night',saved=now()&&!current()?.end
+ game.className='home '+(n?'night':'day')
+ game.innerHTML=paint(n?'throne':({late:'sunset',family:'city',king:'anointKing',valley:'giant'}[mode]||'cover'))+
+ '<header>'+btn('about',icon('book'),'round','关于本篇')+installButton()+sound()+'</header>'+
+ '<section class="coverContent"><div class="brand"><div class="kicker"><i></i>圣经人物志<i></i></div><h1>大卫</h1><div class="english">从羊圈到王城　·　'+sequenceByMode[mode].length+' 关</div></div>'+
+ '<div class="launch"><div class="chapter">'+titles[mode]+'</div>'+
+ btn('start',(saved?'继续故事':'开始故事')+icon('arrow'),'start')+
+ (saved?btn('restart','从头开始','small restart'):'')+
+ btn('chapters',icon('book')+'选择起点 · 直达晚年','small switch')+
+ '</div></section>'
+ window.scrollTo(0,0)
+}
+function draw(forward=false){
+ const prior=!atHome&&game.querySelector(".painting img")
+ if(prior){
+  let style=getComputedStyle(prior)
+  prior.style.transform=style.transform
+  prior.style.objectPosition=style.objectPosition
+ }
+ atHome=false
+ const s=current(),m=memory(),[place,person,chapter]=parts[s.part]
+ const text=typeof s.body==='function'?s.body(m):s.body
+ const tag=s.kind||(s.end?'全篇终':s.verse?'经文与默想':'据经文改编')
+ const night=s.dark
+ const previous=gates[path().at(-2)?.id]
+ game.className='reading '+(night?'night':'day')+(currentGate()?' deciding':'')
+ game.innerHTML=paint(framing[now()]?.[0]||s.pic)+
+ '<header>'+btn('menu',icon('menu'),'round','故事菜单')+
+ stampForDecision()+'<div class="tools">'+sound()+btn('notes',icon('book')+'手记','round book','阅读手记')+'</div></header>'+
+ '<section class="leaf"><article><div class="location"><span class="stamp">'+chapter+'</span>'+place+'<i></i>'+person+
+ (s.note?btn('note:'+s.note,icon('book')+notes[s.note][0],'gloss'):'')+'</div>'+
+ (s.verse?'<div class="scripture '+(s.verse.length>16?'long':'')+'">'+ornament+'<h2>'+s.verse.replaceAll('\n','<br>')+'</h2><small>'+s.ref+'</small></div>':'<h2>'+s.title+'</h2>')+
+ (previous?'<div class="insight">'+(currentGate()?'✓ 上一步选对了　':'')+previous.feedback+'</div>':'')+(text?'<p>'+text+'</p>':'')+(s.say?'<blockquote>“'+s.say+'”<cite>—— '+s.who+'</cite></blockquote>':'')+
+ (s.question?'<p class="ask">'+s.question+'</p>':'')+
+ '<div class="choices '+(s.choices?.length>1?'decision':'')+'">'+(s.end?btn('review','回看我的选择'+icon('back'),'pick solo')+btn('notes','重读手记'+icon('book'),'pick')+
+ btn('chapters','从另一段开始','pick')+
+ btn('home','回到封面','pick'):optionsFor(s))+
+ '</div><footer>'+btn('back',icon('back')+(path().length>1?'上一步':'封面'),'rewind')+'<span class="'+(s.kind?'tag':'')+'">'+tag+(!s.verse&&s.ref?'　'+s.ref:'')+'</span></footer></article></section>'
+ window.scrollTo(0,0)
+ save(mode,path())
+ direct(s,prior,forward)
+}
+function popup(title,body){
+ sheet.innerHTML='<div class="sheetbar"><h2 id="dlgTitle">'+title+'</h2>'+btn('close',icon('close'),'round','关闭')+'</div><div class="sheetbody">'+body+'</div>'
+ if(!sheet.open)sheet.showModal()
+ sheet.scrollTop=0
+}
+function decisions(){
+ return path().slice(0,-1).map(({id},i)=>{
+ const s=scenes[id]
+ if(!s.choices||s.choices.length<2)return ''
+ const choice=s.choices.find(c=>c[1]===path()[i+1].id)
+ return btn('jump:'+i,'<span><small>第 '+numberFor(id)+' 关 · '+parts[s.part][1]+' · '+(s.title||s.verse)+'</small>'+choice[0]+'</span>'+icon('back'),'list history')
+ }).join('')
+}
+function review(){
+ popup('回看我的选择','<p>这里列出已经通过的抉择。点选一项，回到那一题重新尝试。后续进度会被重置。</p>'+decisions()+btn('close','继续阅读','pick solo'))
+}
+function notebook(){
+ let seen=[...new Set(path().map(x=>scenes[x.id].note).filter(Boolean))]
+ popup('旅途手记',(decisions()?btn('review','回看我的选择'+icon('back'),'pick solo timeline'):'')+'<p>随故事逐页收录。轻触标题，重读沿途的细节。</p>'+seen.map(k=>btn('note:'+k,'<span>'+notes[k][0]+'<small>'+notes[k][1]+'</small></span>'+icon('right'),'list')).join('')+
+ (!seen.length?'<p>此刻还没有手记。</p>':'')+'<p class="credit">经文短引依据《和合本》及《和合本修订版》。场景文字为改编，人物内心与假设分支为创作。</p>')
+}
+function menu(){
+ let seen=new Set()
+ let links=path().map(({id},i)=>{
+ let s=scenes[id]
+ if(seen.has(s.part))return ''
+ seen.add(s.part)
+ return btn('jump:'+i,parts[s.part].join(' · ')+icon('right'),'list')
+ }).join('')
+ popup('故事菜单',btn('install','安装与离线状态','list')+'<p>回到已走过的一幕，重新选择。此后的进度会随之改写。</p>'+links+btn('home','保存并回到封面','pick solo')+btn('restart','重新开始本篇','pick'))
+}
+function action(a){
+ let [key,value]=a.split(':')
+ if(busy)return
+ if(failure){
+  if(key==='retry'||key==='back'){if(sheet.open)sheet.close();return retry()}
+  if(!['sound','close','replay','mute'].includes(key))return
+ }
+ if(['sound','start','reset','replay','go','mute'].includes(key))unlock()
+ if(key==='install')return installInfo()
+ if(key==='installNow')return nativeInstall()
+ if(key==='sound')return panel()
+ if(key==='mute'){mix.mute=!mix.mute;adjust();sheet.querySelector('[data-act=mute]').textContent=mix.mute?'恢复声音':'全部静音';return}
+ if(key==='replay'){
+  if(sheet.open)sheet.close()
+  if(mix.mute||!mix.voice){mix.mute=false;if(!mix.voice)mix.voice=90;adjust()}
+  return sayLine()
+ }
+ if(sheet.open)sheet.close()
+ if(key==='close')return
+ if(key==='home')return home()
+ if(key==='chapters')return chapters()
+ if(key==='open'&&Object.hasOwn(openings,value)){mode=value;save('last',mode);if(location.hash)location.hash=mode;return home()}
+ if(key==='menu')return menu()
+ if(key==='notes')return notebook()
+ if(key==='review')return review()
+ if(key==='note'){
+ const [title,ref,context,question]=notes[value]
+ return popup(title,'<small>'+ref+'</small><p>'+context+'</p><blockquote>'+question+'</blockquote>'+btn('notes',icon('book')+'全部手记','list')+btn('close','回到故事','pick solo'))
+ }
+ if(key==='about')return popup('大卫 · 生平篇','<p>从先知撒母耳的眼睛望向伯利恒，再走进大卫的生活。从伯利恒到大卫城，六个起点各自保留进度。</p><p>轻触书页，查看当时的风俗与经文线索。标有“情境想象”或“假设推演”的片段属于创作。全篇有 '+sequenceByMode.day.length+' 次抉择。有的要辨认经文记载，有的请你尝试在大卫犯错前停下。选错后会看到结局与经文线索，点「重新选择」回到原题。选对才能前进。</p><p class="credit">标明和合本的经句采用和合本，其余经文短引选自《和合本修订版》© 2006, 2010 香港圣经公会。其余叙述为改编。个人试玩稿，角色与旁白为合成配音，台词含改编。配乐、环境声和插画均为本篇制作。进度仅保存在当前浏览器可用的本地空间内。</p>'+btn('close','合上书页','pick solo'))
+ if(key==='restart')return popup('重新开始？','<p>这将重置当前开场的进度，其他起点不受影响。</p>'+btn('reset','重新开始','pick solo')+btn('close','保留进度','pick'))
+ if(key==='start'||key==='reset'){
+ if(key==='reset'||!now()||current().end)paths[mode]=[{id:openings[mode]}]
+ }else if(key==='back'){
+ if(path().length<2)return home()
+ path().pop()
+ }else if(key==='jump')paths[mode]=path().slice(0,Number(value)+1)
+ else if(key==='go')return choose(value)
+ else return
+ draw()
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-act]')
+ if(b&&!busy){
+  const a=b.dataset.act
+  if(a.startsWith('go:')){
+   stopLine()
+   if(b.closest('.decision')){
+    const correct=current().choices[Number(a.split(':')[1])][1]===currentGate().target
+    if(correct)fx('choose',.52)
+    if(!reduce.matches){
+     busy=true;game.inert=true;b.classList.add('chosen',correct?'good':'bad')
+     b.querySelector('b').textContent=correct?'✓':'×'
+     setTimeout(()=>{busy=false;game.inert=false;action(a)},380)
+     return
+    }
+   }
+  }
+  action(a)
+ }
+ else if(e.target===sheet&&e.clientY<sheet.getBoundingClientRect().top)sheet.close()
+})
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!sheet.open&&!atHome&&!busy){if(failure)retry();else menu()}
+})
+
+// Three independently adjustable stems. Audio unlocks only on a user gesture.
+const mix={...{voice:90,space:64,score:56,mute:false},...get('mix',{})}
+let ctx,master,stems,room,underscoring,spoken,landscape,mood='',sequence=0,pendingLine=0
+const bank=new Map()
+function sound(){return btn('sound',icon(mix.mute?'off':'on'),'round audio','声音设置')}
+function panel(){
+ popup('声音设置','<p>戴上耳机，听听远近的脚步、羊铃和回声。</p>'+
+ Object.entries({voice:'人物与旁白',space:'环境与动作',score:'配乐'}).map(([k,name])=>'<label class="fader">'+name+'<input type="range" min="0" max="100" value="'+mix[k]+'" data-stem="'+k+'"><output>'+mix[k]+'</output></label>').join('')+
+ btn('mute',mix.mute?'恢复声音':'全部静音','pick solo')+(!atHome?btn('replay','重听这一句','pick'):'')+
+ '<p class="credit">普通话为合成配音，含戏剧化改写与想象。轻触画面下方的台词可以重听。</p>'+btn('close','完成','pick'))
+}
+function ramp(param,value,fade=.12){
+ let t=ctx.currentTime
+ param.cancelScheduledValues(t);param.setTargetAtTime(value,t,fade/3)
+}
+function adjust(){
+ save('mix',mix)
+ if(ctx){
+  for(let k of Object.keys(stems))ramp(stems[k].gain,mix[k]/100*.9,.05)
+  ramp(master.gain,mix.mute?0:1,.04)
+ }
+ const b=game.querySelector('.audio')
+ if(b)b.outerHTML=sound()
+}
+document.addEventListener('input',e=>{
+ const k=e.target.dataset.stem
+ if(!k)return
+ mix[k]=+e.target.value;e.target.nextElementSibling.value=mix[k];adjust()
+})
+function gain(parent,v=1){let g=ctx.createGain();g.gain.value=v;g.connect(parent);return g}
+function unlock(){
+ try{
+ if(!ctx){
+  ctx=new(window.AudioContext||window.webkitAudioContext)()
+  const limiter=ctx.createDynamicsCompressor()
+  limiter.threshold.value=-12;limiter.ratio.value=3;limiter.connect(ctx.destination)
+  master=gain(limiter,mix.mute?0:1)
+  stems={voice:gain(master),space:gain(master),score:gain(master)}
+  underscoring=gain(stems.score)
+  room=ctx.createConvolver()
+  const impulse=ctx.createBuffer(2,Math.round(ctx.sampleRate*1.6),ctx.sampleRate)
+  for(let i=0;i<2;i++){
+   const u=impulse.getChannelData(i)
+   for(let j=0;j<u.length;j++)u[j]=j<ctx.sampleRate*.033?0:(Math.random()*2-1)*(1-j/u.length)**5
+  }
+  room.buffer=impulse;room.connect(stems.voice)
+  adjust()
+ }
+ if(ctx.state!=='running'&&!document.hidden)ctx.resume().catch(()=>{})
+ }catch(e){console.warn('设备未能播放声音',e)}
+}
+function decoded(k){
+ if(bank.has(k)){
+  const hit=bank.get(k);bank.delete(k);bank.set(k,hit)
+ }else{
+  if(bank.size>=12)bank.delete(bank.keys().next().value)
+ const b=atob(sounds[k]),a=new Uint8Array(b.length)
+ for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i)
+ bank.set(k,ctx.decodeAudioData(a.buffer).catch(e=>{console.warn(k,e);return null}))
+ }
+ return bank.get(k)
+}
+function play(buffer,to,v,pan=0,loop=false){
+ let source=ctx.createBufferSource(),g=gain(to,v)
+ source.buffer=buffer;source.loop=loop
+ if(pan&&ctx.createStereoPanner()){
+  let p=ctx.createStereoPanner();p.pan.value=pan;source.connect(p).connect(g)
+ }else source.connect(g)
+ source.start();return {source,g}
+}
+function fade(obj,seconds){
+ if(!obj)return
+ ramp(obj.g.gain,0,seconds);obj.source.stop(ctx.currentTime+seconds+.05)
+}
+function fx(k,v=.36){
+ if(!ctx)return
+ const n=sequence
+ decoded(k+'Fx').then(b=>{if(b&&n===sequence&&!atHome)play(b,stems.space,v)})
+}
+function placeFor(id){
+ // Failed choices keep the acoustics of the decision that led to them.
+ if(outcomes[id])id=path().at(-1).id
+ if(['giant','victory','bear','brook','share','ziklag','smoke','orders'].includes(id))return 'camp'
+ if(['anointKing','gate','city','table','mule'].includes(scenes[id].pic))return 'village'
+ if(['town','fear','eliab','guess','voice','wait','eyes','seven','absent','again','anoint','called'].includes(id))return 'village'
+ if(['guard','challenge','anger','ask','explain','actual'].includes(id))return 'camp'
+ return scenes[id].dark?'room':'field'
+}
+function setPlace(k){
+ if(landscape?.key===k)return
+ const n=sequence
+ decoded(k+'Bed').then(b=>{
+  if(!b||sequence!==n)return
+  fade(landscape,1.4);landscape=play(b,stems.space,0,0,true)
+  landscape.key=k;ramp(landscape.g.gain,.265,1.45)
+ })
+}
+// The three reference arrangements carry their own dynamics and timing.
+const leads={hill:2.54,wait:1.9,fear:1.9}
+let musicLayer=null,scoreToken=0,phrase=0
+function setMusic(name,once=false){
+ const token=++scoreToken
+ if(!once&&musicLayer?.name===name)return
+ decoded(name).then(buffer=>{
+  if(token!==scoreToken||atHome||!buffer)return
+  if(musicLayer)musicLayer.source.onended=null
+  fade(musicLayer,once?.48:1.08)
+  const layer=play(buffer,underscoring,0,0,!once)
+  layer.name=name;musicLayer=layer;phrase++
+  ramp(layer.g.gain,once?1.33:.92,once?.11:.85)
+  if(once)layer.source.onended=()=>{
+   if(token!==scoreToken||atHome)return
+   musicLayer=null
+   duck(false)
+   setMusic(mood+'Score')
+  }
+ })
+}
+function duck(voice){
+ const decision=current()?.choices?.length>1
+ const level=voice&&mix.voice>0?.59:decision?.79:.98
+ ramp(underscoring.gain,level,voice?.16:1.15)
+}
+function stopLine(){
+ pendingLine++
+ if(spoken){spoken.source.onended=null;fade(spoken,.09);spoken=null}
+ game.querySelector('.caption')?.classList.remove('live')
+}
+function sayLine(delay=0){
+ if(!ctx||atHome)return
+ stopLine()
+ const token=pendingLine,id=now(),key=id==='echo'?'eyes':id
+ const lead=leads[id]||0
+ if(lead){
+  ramp(underscoring.gain,1,.15)
+  setMusic(id+'Cue',true)
+ }else duck(true)
+ Promise.all([decoded(key),new Promise(r=>setTimeout(r,lead?lead*1000:delay))]).then(([b])=>{
+  if(token!==pendingLine||atHome)return
+  if(!b){duck(false);return}
+  const far=['lamb','summon','news','town'].includes(id)
+  const pan=far?-.30:['challenge','send','absent','anger'].includes(id)?.16:0
+  const wet=far?.30:placeFor(id)==='room'?.185:.073
+  spoken=play(b,stems.voice,far?.88:1,pan)
+  spoken.g.connect(gain(room,wet))
+  const c=game.querySelector('.caption')
+  c?.classList.add('live')
+  spoken.source.onended=()=>{if(pendingLine===token){spoken=null;c?.classList.remove('live');if(!lead)duck(false)}}
+ })
+}
+function scoreScene(delay){
+ if(!ctx)return
+ sequence++
+ const id=now(),place=placeFor(id)
+ mood=(current().verse&&id!=='night'||current().end)?'light':place
+ setPlace(place)
+ if(!leads[id])setMusic(mood+'Score')
+ const cue=({flight:'step',abbey:'step',bath:'step',plans:'paper',nob:'step',tribes:'chime',mule:'chime',dawn:'chime',town:'step',eliab:'step',absent:'step',summon:'step',guard:'step',send:'step',memory:'paper',handoff:'paper',anoint:'chime',called:'chime',echo:'chime',nightEcho:'chime'})[id]
+ if(cue)fx(cue,cue==='chime'?.22:cue==='paper'?.20:.31)
+ sayLine(delay+340)
+}
+function silence(){
+ if(!ctx)return
+ sequence++;scoreToken++;stopLine()
+ fade(landscape,.48);landscape=null
+ if(musicLayer)musicLayer.source.onended=null
+ fade(musicLayer,.42);musicLayer=null;mood=''
+}
+document.addEventListener('visibilitychange',()=>{
+ if(!ctx)return
+ if(document.hidden)ctx.suspend().catch(()=>{})
+ else ctx.resume().catch(()=>{})
+})
+
+const mediaPacks=[["media-e394aacc33f26e.json",3968127],["media-95886a6c096295.json",3897194],["media-05f3183092f21b.json",3976967],["media-30e5e0e04ce48d.json",3954567],["media-b472170693390c.json",3798031],["media-c5914cac41bb8d.json",3778995]];
+const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone
+const cacheId='david-d741dc46a5d13a'
+let promptInstall,offline=false,finished=false,verifyTimer
+function installButton(){
+ const label=standalone()?(offline?'可离线玩':'离线状态'):'安装到桌面'
+ return btn('install','<svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>'+label,'install')
+}
+function refreshInstall(){
+ const button=document.querySelector('header .install')
+ if(button)button.outerHTML=installButton()
+ const status=document.querySelector('#offlineState')
+ if(status)status.textContent=stateText()
+}
+function stateText(){
+ return offline?'本机已准备好，可离线玩。':finished?'离线准备尚未完成，请联网重新打开，或换用系统浏览器。':'正在检查游戏的离线文件…'
+}
+function installInfo(){
+ const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1
+ const a='<li><strong>iPhone</strong><br>用 Safari 打开，点「分享」，选「添加到主屏幕」。如有「作为网页 App 打开」，请保持开启，再点「添加」。</li>'
+ const b='<li><strong>安卓</strong><br>在 Chrome 中打开，点右上角菜单，选择「添加到主屏幕」或「安装应用」，按提示确认。</li>'
+ popup('安装与离线','<p id="offlineState" role="status">'+stateText()+'</p>'+
+ (standalone()?'':(promptInstall?btn('installNow','安装大卫','pick solo'):'')+
+ '<p>若在微信里打开，请先点右上角菜单，用手机浏览器打开。</p><ul class="devices">'+(ios?a+b:b+a)+'</ul>')+
+ '<p>安装后，请联网从桌面图标打开一次，等封面显示「可离线玩」再断网。浏览器和桌面版的进度可能分开保存，建议从桌面开始玩。</p><p class="credit">进度仅存于当前设备。清除网站数据会移除存档和离线文件。王家篇涉及性暴力和丧亲。测试版 1.0</p>'+btn('close','知道了','pick solo'))
+}
+async function nativeInstall(){
+ const pending=promptInstall;promptInstall=null
+ if(pending)try{await pending.prompt();await pending.userChoice}catch{}
+ installInfo()
+}
+window.addEventListener('beforeinstallprompt',ev=>{ev.preventDefault();promptInstall=ev})
+window.addEventListener('appinstalled',()=>{promptInstall=null;refreshInstall()})
+let resumeAudio=false
+document.addEventListener('visibilitychange',()=>{
+ if(!ctx)return
+ if(document.hidden){resumeAudio=ctx.state==='running';if(resumeAudio)ctx.suspend().catch(()=>{})}
+ else if(resumeAudio){resumeAudio=false;ctx.resume().catch(()=>{})}
+})
+async function verify(){
+ if(!navigator.serviceWorker?.controller)return
+ const channel=new MessageChannel()
+ channel.port1.onmessage=e=>{offline=e.data===cacheId;finished=true;refreshInstall();channel.port1.close()}
+ navigator.serviceWorker.controller.postMessage('verify',[channel.port2])
+}
+async function initWorker(){
+ try{
+  if(!navigator.serviceWorker)throw Error('unsupported')
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(atHome)verify()})
+  await navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'})
+  await navigator.serviceWorker.ready
+  verify()
+ }catch{finished=true;refreshInstall()}
+}
+async function startMobile(){
+ document.getElementById('again').onclick=()=>location.reload()
+ const total=mediaPacks.reduce((n,item)=>n+item[1],0)
+ let done=0,cache
+ try{cache=await caches.open(cacheId)}catch{}
+ async function readPack([url,length]){
+  let stored=await cache?.match(url).catch(()=>null)
+  let packed
+  if(stored)try{packed=await stored.json()}catch{}
+  if(!packed?.art||!packed?.sounds){
+   const r=await fetch(url)
+   if(!r.ok)throw Error('media')
+   const data=await r.text()
+   if(data.length!==length)throw Error('size')
+   packed=JSON.parse(data)
+   if(cache)try{await cache.put(url,new Response(data,{headers:{'Content-Type':'application/json'}}))}catch{}
+  }
+  Object.assign(art,packed.art);Object.assign(sounds,packed.sounds)
+  done+=length
+  const percent=Math.round(done/total*100)
+  document.querySelector('progress').value=percent
+  document.querySelector('#load').textContent='正在载入故事与声音　'+percent+'%'
+ }
+ const todo=mediaPacks.slice()
+ const worker=async()=>{while(todo.length)await readPack(todo.shift())}
+ const jobs=await Promise.allSettled([worker(),worker(),worker()])
+ if(jobs.some(j=>j.status==='rejected'))throw Error('load failed')
+ home()
+ verifyTimer=setTimeout(()=>{if(!offline){finished=true;refreshInstall()}},15000)
+ initWorker()
+}
+startMobile().catch(()=>{
+ const label=document.querySelector('#load')
+ if(label){label.textContent='部分素材未能载入，请检查网络后重试。';document.querySelector('#again').hidden=false}
+})
+
+</script></body></html>
