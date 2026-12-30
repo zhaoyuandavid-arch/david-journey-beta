@@ -40,19 +40,14 @@ progress{width:100%;height:9px;accent-color:#9e5632}
 <script>
 (()=>{
 'use strict'
-const info={"version":"a30eb26aab10b1be6201","game":["play-8ac4902a86d89ce5cc7a-cbe714.bin","play-936a142a3bc7e74f7ebc-cbe714.bin","play-453d5f0709bd2cc41529-cbe714.bin","play-f7a1192117713e4f674c-cbe714.bin","play-eec68521891d2a45fa53-cbe714.bin","play-34fc532274465bee3f2d-cbe714.bin","play-d27bcfbd20757df28eff-cbe714.bin","play-2a29ed835fe4891ee5f5-cbe714.bin","play-320ad42a561cf6228f88-cbe714.bin","play-1febd765d47fbe90e6ce-cbe714.bin","play-f380e80293010c074f0c-cbe714.bin","play-ff6b966643bd0c092a1d-cbe714.bin"],"apk":["android-1f862ec644b4cba1b35a-cbe714.bin","android-c02bc0c98d5abfc93593-cbe714.bin","android-1d7f8861cfa1dfeea6c7-cbe714.bin","android-e881ac029dc1fba2cdf6-cbe714.bin","android-b305c14941f7b80a0dd2-cbe714.bin","android-f4f903e0b4fe3851578a-cbe714.bin","android-9a812b2df2190a97bea0-cbe714.bin","android-783526e475e6a7d87233-cbe714.bin","android-3020e38c82f2e1ee1221-cbe714.bin","android-45c94c000e686e176631-cbe714.bin","android-e0b4447b1127ca6797c7-cbe714.bin","android-1d3e253d5c695d522609-cbe714.bin"],"proof":"mL5h0BVVBUpBYpGpA7PTqzUGzZMaNB74kKlBM1NGk2Lt"}, $=id=>document.getElementById(id)
+const info={"version":"412c58866df75d87952d","game":["play-8ac4902a86d89ce5cc7a-cbe714.bin","play-936a142a3bc7e74f7ebc-cbe714.bin","play-453d5f0709bd2cc41529-cbe714.bin","play-f7a1192117713e4f674c-cbe714.bin","play-eec68521891d2a45fa53-cbe714.bin","play-34fc532274465bee3f2d-cbe714.bin","play-d27bcfbd20757df28eff-cbe714.bin","play-2a29ed835fe4891ee5f5-cbe714.bin","play-320ad42a561cf6228f88-cbe714.bin","play-1febd765d47fbe90e6ce-cbe714.bin","play-f380e80293010c074f0c-cbe714.bin","play-ff6b966643bd0c092a1d-cbe714.bin"],"apk":["android-1f862ec644b4cba1b35a-cbe714.bin","android-c02bc0c98d5abfc93593-cbe714.bin","android-1d7f8861cfa1dfeea6c7-cbe714.bin","android-e881ac029dc1fba2cdf6-cbe714.bin","android-b305c14941f7b80a0dd2-cbe714.bin","android-f4f903e0b4fe3851578a-cbe714.bin","android-9a812b2df2190a97bea0-cbe714.bin","android-783526e475e6a7d87233-cbe714.bin","android-3020e38c82f2e1ee1221-cbe714.bin","android-45c94c000e686e176631-cbe714.bin","android-e0b4447b1127ca6797c7-cbe714.bin","android-1d3e253d5c695d522609-cbe714.bin"],"proof":"FYFFFjgDv5ZKIiUNNrI8vkeHeYWSobpdNH6CwuV6C-7c"}, $=id=>document.getElementById(id)
 const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1
 const android=/Android/i.test(navigator.userAgent),wechat=/MicroMessenger/i.test(navigator.userAgent)
 const app=!!navigator.standalone||matchMedia('(display-mode: standalone)').matches
 const root=new URL('./',location.href),store='journey.pair.invite',name='pairAccess'
 let access,token,busy=false,saved=true,cache,ready
-// Keep the temporary home-screen handoff cookie off ordinary asset requests.
 function readCookie(){
- const before=location.href
- try{
-  history.replaceState(null,'',new URL('handoff',root))
-  return document.cookie.split('; ').find(s=>s.startsWith(name+'='))?.slice(name.length+1)
- }finally{history.replaceState(null,'',before)}
+ return document.cookie.split('; ').find(s=>s.startsWith(name+'='))?.slice(name.length+1)
 }
 function resume(){try{return localStorage.getItem(store)||readCookie()}catch{return ''}}
 const b64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))
@@ -77,7 +72,7 @@ async function auth(code){
  try{
   localStorage.setItem(store,code)
   // Temporary login state for Safari's Add to Home Screen handoff.
-  if(ios)document.cookie=name+'='+code+'; Max-Age='+(app?0:900)+'; Secure; SameSite=Strict; Path='+root.pathname+'handoff'
+  if(ios&&!wechat)document.cookie=name+'='+code+'; Max-Age='+(app?0:600)+'; Secure; SameSite=Strict; Path='+root.pathname
  }catch{}
  $('gate').hidden=true;$('options').hidden=false
  $('title').textContent='两章邀请体验';$('status').textContent=''
@@ -116,7 +111,7 @@ async function load(id,save){
  for(let attempt=0;attempt<3;attempt++){
   const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),45000)
   try{
-   const res=await fetch(path,{signal:abort.signal,cache:attempt?'reload':'default'})
+   const res=await fetch(path,{credentials:'omit',signal:abort.signal,cache:attempt?'reload':'default'})
    if(!res.ok)throw Error()
    const data=await res.arrayBuffer(),part=await unlock(data)
    if(save&&cache)try{await cache.put(path,new Response(data))}catch{saved=false}

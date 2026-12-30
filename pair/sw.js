@@ -1,8 +1,8 @@
-const ver='pair-invite-a30eb26aab10b1be6201',base=new URL('./',location.href).href
+const ver='pair-invite-412c58866df75d87952d',base=new URL('./',location.href).href
 const items=['./','poster.jpg','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png']
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(ver)
- await c.addAll(items.map(i=>new Request(new URL(i,base),{cache:'reload'})))
+ await c.addAll(items.map(i=>new Request(new URL(i,base),{cache:'reload',credentials:'omit'})))
  await self.skipWaiting()
 })()))
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
