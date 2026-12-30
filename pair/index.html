@@ -1,0 +1,180 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f5e9d5"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="大卫">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" href="./icon-192.png">
+<title>大卫 · 伯利恒与以拉谷</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#f6ead6;color:#28252a}body{font-family:'Songti SC','Noto Serif CJK SC',serif}
+#entry{max-width:530px;margin:auto;min-height:100svh;display:flex;flex-direction:column;padding-bottom:max(22px,env(safe-area-inset-bottom))}
+#hero{background:linear-gradient(#f6ead6 0%,transparent 40%,transparent 79%,#f6ead6),url('poster.jpg') 50% 14%/cover;flex:auto;min-height:clamp(240px,45svh,520px);text-align:center;padding-top:max(4vh,env(safe-area-inset-top))}
+#hero small{color:#843817;font:14px system-ui;letter-spacing:.35em;padding-left:.35em}
+h1{font-size:clamp(54px,10svh,85px);font-weight:500;letter-spacing:.2em;padding-left:.2em;margin:4px auto;line-height:1.22}
+#hero p{font-size:18px;letter-spacing:.25em;color:#772f19;margin:5px 0}
+#panel{padding:0 7.7%;text-align:center}h2{font-size:23px;font-weight:600;letter-spacing:.07em;margin:.65em 0 .4em}
+p{margin:10px 0;line-height:1.7;font-size:16px}button,a,input{font:inherit;touch-action:manipulation}
+button,a{cursor:pointer;display:block;text-align:center;text-decoration:none;color:#7f391f;border:0;background:none;padding:11px 3px;font-size:16px;margin:auto;min-height:44px}button:active,a:active{transform:scale(.97)}
+button.primary,a.primary{width:100%;background:#202f39;color:#fff1d3;box-shadow:inset 0 0 0 4px #202f39,inset 0 0 0 5px #b89969;border-radius:7px;letter-spacing:.1em;padding:15px 5px;font-size:19px;margin:14px auto 4px}
+button:disabled{opacity:.6}#entry input{width:100%;padding:14px;background:#fff9ec;border:1px solid #a88761;border-radius:5px;font-size:16px}
+#status,#tips{font:14px/1.6 system-ui;color:#704834;margin:9px 0}#status:empty,#tips:empty{display:none}
+#actions{display:flex;align-items:center;justify-content:space-around}
+progress{width:100%;height:9px;accent-color:#9e5632}
+[hidden]{display:none!important}
+#run{position:fixed;inset:0;width:100%;height:100%;height:100dvh;border:0;display:block;background:#f6ead6}
+@media(min-width:540px){#hero{box-shadow:inset 56px 0 48px -34px #f6ead6,inset -56px 0 48px -34px #f6ead6}}
+@media(orientation:landscape) and (max-height:550px){#entry{flex-direction:row;max-width:960px;align-items:center;padding-bottom:0}#panel,#hero{width:50%;padding-inline:4%}#hero{min-height:100svh}h2{margin-top:14px}#actions button{font-size:15px}}
+</style></head><body>
+<main id="entry"><div id="hero"><small>圣经人物志</small><h1>大卫</h1><p>伯利恒与以拉谷</p></div>
+<section id="panel"><h2 id="title">两章邀请体验</h2>
+<p id="intro">第一章　伯利恒之晨　·　第二章　那几只羊</p>
+<form id="gate" hidden><input aria-label="完整邀请链接或邀请码" type="password" placeholder="粘贴完整邀请链接或邀请码" autocomplete="off" maxlength="300" required><button class="primary">打开邀请</button></form>
+<div id="options" hidden>
+<button id="primary" class="primary"></button>
+<a class="primary" id="save" download="David-Trial-1.0.apk" hidden>保存安卓安装包</a>
+<div id="actions"><button id="browser">在浏览器体验</button><button id="copy">复制邀请链接</button></div>
+</div>
+<progress id="bar" hidden max="100"></progress>
+<p id="status" role="status" aria-live="polite"></p><p id="tips"></p>
+<noscript>请在支持 JavaScript 的系统浏览器中打开。</noscript>
+</section></main>
+<script>
+(()=>{
+'use strict'
+const info={"version":"a30eb26aab10b1be6201","game":["play-8ac4902a86d89ce5cc7a-cbe714.bin","play-936a142a3bc7e74f7ebc-cbe714.bin","play-453d5f0709bd2cc41529-cbe714.bin","play-f7a1192117713e4f674c-cbe714.bin","play-eec68521891d2a45fa53-cbe714.bin","play-34fc532274465bee3f2d-cbe714.bin","play-d27bcfbd20757df28eff-cbe714.bin","play-2a29ed835fe4891ee5f5-cbe714.bin","play-320ad42a561cf6228f88-cbe714.bin","play-1febd765d47fbe90e6ce-cbe714.bin","play-f380e80293010c074f0c-cbe714.bin","play-ff6b966643bd0c092a1d-cbe714.bin"],"apk":["android-1f862ec644b4cba1b35a-cbe714.bin","android-c02bc0c98d5abfc93593-cbe714.bin","android-1d7f8861cfa1dfeea6c7-cbe714.bin","android-e881ac029dc1fba2cdf6-cbe714.bin","android-b305c14941f7b80a0dd2-cbe714.bin","android-f4f903e0b4fe3851578a-cbe714.bin","android-9a812b2df2190a97bea0-cbe714.bin","android-783526e475e6a7d87233-cbe714.bin","android-3020e38c82f2e1ee1221-cbe714.bin","android-45c94c000e686e176631-cbe714.bin","android-e0b4447b1127ca6797c7-cbe714.bin","android-1d3e253d5c695d522609-cbe714.bin"],"proof":"mL5h0BVVBUpBYpGpA7PTqzUGzZMaNB74kKlBM1NGk2Lt"}, $=id=>document.getElementById(id)
+const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1
+const android=/Android/i.test(navigator.userAgent),wechat=/MicroMessenger/i.test(navigator.userAgent)
+const app=!!navigator.standalone||matchMedia('(display-mode: standalone)').matches
+const root=new URL('./',location.href),store='journey.pair.invite',name='pairAccess'
+let access,token,busy=false,saved=true,cache,ready
+// Keep the temporary home-screen handoff cookie off ordinary asset requests.
+function readCookie(){
+ const before=location.href
+ try{
+  history.replaceState(null,'',new URL('handoff',root))
+  return document.cookie.split('; ').find(s=>s.startsWith(name+'='))?.slice(name.length+1)
+ }finally{history.replaceState(null,'',before)}
+}
+function resume(){try{return localStorage.getItem(store)||readCookie()}catch{return ''}}
+const b64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))
+const unlock=async data=>{
+ const view=new Uint8Array(data)
+ return crypto.subtle.decrypt({name:'AES-GCM',iv:view.slice(0,12)},access,view.slice(12))
+}
+function gate(msg){
+ $('gate').hidden=false;$('options').hidden=true;$('title').textContent='仅限受邀体验'
+ $('intro').textContent='请用邀请卡上的二维码进入。若已添加到主屏幕，可在此粘贴原邀请链接。'
+ $('status').textContent=msg
+}
+async function auth(code){
+ if(!code)return gate('')
+ if(!crypto.subtle)return gate('请在 Safari 或手机系统浏览器中用原链接打开。')
+ try{
+  if(!/^[A-Za-z0-9_-]{22}$/.test(code))throw Error()
+  access=await crypto.subtle.importKey('raw',b64(code),'AES-GCM',false,['decrypt'])
+  await unlock(b64(info.proof))
+ }catch{return gate('邀请无效，请重新扫描完整二维码。')}
+ token=code
+ try{
+  localStorage.setItem(store,code)
+  // Temporary login state for Safari's Add to Home Screen handoff.
+  if(ios)document.cookie=name+'='+code+'; Max-Age='+(app?0:900)+'; Secure; SameSite=Strict; Path='+root.pathname+'handoff'
+ }catch{}
+ $('gate').hidden=true;$('options').hidden=false
+ $('title').textContent='两章邀请体验';$('status').textContent=''
+ $('intro').textContent='伯利恒之晨　·　那几只羊'
+ if(wechat){
+  $('title').textContent='请用系统浏览器打开'
+  $('intro').textContent='轻触右上角菜单，选择用'+(ios?' Safari ':'浏览器')+'打开。也可以复制邀请链接后粘贴到浏览器。'
+  $('primary').hidden=true;$('browser').hidden=true;return
+ }
+ ready=prepare()
+ if(app)return launch(false)
+ $('primary').textContent=android?'准备安卓安装包 · 24 MB':ios?'复制邀请链接备用':'下载安卓安装包 · 24 MB'
+ if(ios){
+  $('intro').textContent='用 Safari 点「共享」中的「添加到主屏幕」，开启「作为网页 App 打开」后点「添加」。'
+  $('copy').hidden=true
+  $('tips').textContent='首次请联网从桌面打开。若提示验证，请粘贴原邀请链接。'
+ }else $('tips').textContent=android?'下载后打开 APK，按系统提示安装。也可以不安装，直接在浏览器体验。':'iPhone 请用 Safari 打开邀请链接，添加到主屏幕。'
+}
+async function prepare(){
+ try{
+  cache=await caches.open('pair-invite-'+info.version)
+  await navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'})
+  await navigator.serviceWorker.ready
+  return true
+ }catch{return false}
+}
+async function copy(){
+ const url=root.href+'#'+token
+ try{await navigator.clipboard.writeText(url);$('status').textContent=ios?'邀请已复制。现在请点 Safari 的共享按钮。':'邀请已复制，请只发给受邀人。'}
+ catch{prompt('请复制这条完整邀请链接',url)}
+}
+async function load(id,save){
+ const path=new URL(id,root).href
+ let r=save&&cache&&await cache.match(path).catch(()=>null)
+ if(r)try{return await unlock(await r.arrayBuffer())}catch{}
+ for(let attempt=0;attempt<3;attempt++){
+  const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),45000)
+  try{
+   const res=await fetch(path,{signal:abort.signal,cache:attempt?'reload':'default'})
+   if(!res.ok)throw Error()
+   const data=await res.arrayBuffer(),part=await unlock(data)
+   if(save&&cache)try{await cache.put(path,new Response(data))}catch{saved=false}
+   return part
+  }catch(e){if(attempt===2)throw e}
+  finally{clearTimeout(timer)}
+ }
+}
+async function launch(apk){
+ if(busy)return
+ busy=true;$('options').hidden=true;$('tips').textContent='';$('bar').hidden=false;$('bar').value=0
+ const title=apk?'正在准备安卓安装包':'正在准备画面与声音'
+ $('title').textContent=title;$('intro').textContent='伯利恒之晨　·　那几只羊'
+ $('status').textContent='请保持页面打开'
+ try{
+  const list=apk?info.apk:info.game,parts=[],todo=list.map((file,i)=>({file,i}))
+  let done=0
+  await Promise.race([ready,new Promise(r=>setTimeout(r,3000))])
+  if(!cache)saved=false
+  const worker=async()=>{while(todo.length){
+   const {file,i}=todo.shift()
+   parts[i]=await load(file,!apk)
+   const pct=Math.round(++done/list.length*100)
+   $('bar').value=pct;$('status').textContent='已载入 '+pct+'%'
+  }}
+  const results=await Promise.allSettled([worker(),worker(),worker()])
+  if(results.some(r=>r.status==='rejected'))throw Error()
+  const file=new Blob(parts,{type:apk?'application/vnd.android.package-archive':'application/gzip'})
+  $('bar').hidden=true
+  if(apk){
+   $('save').href=URL.createObjectURL(file);$('save').hidden=false
+   $('primary').hidden=true;$('options').hidden=false;$('title').textContent='安装包已准备好'
+   $('status').textContent='点「保存安卓安装包」，下载完成后打开文件安装。'
+   $('tips').textContent='大卫 1.0.0　·　安卓 8 及以上，需新版 WebView'
+   busy=false;return
+  }
+  const source=await new Response(file.stream().pipeThrough(new DecompressionStream('gzip'))).text()
+  const doc=new Blob([source],{type:'text/html;charset=utf-8'})
+  const view=document.createElement('iframe')
+  view.id='run';view.title='大卫 · 伯利恒与以拉谷';view.allow='autoplay'
+  view.src=URL.createObjectURL(doc)
+  const offline=saved&&!!await Promise.race([ready,new Promise(r=>setTimeout(()=>r(false),3500))])
+  $('title').textContent=offline?'画面与声音已存好':'已准备好'
+  $('status').textContent=offline?'可以离线体验':'本次未确认离线保存，请保持联网。'
+  await new Promise(r=>setTimeout(r,900))
+  view.onload=()=>{$('entry').hidden=true}
+  document.body.appendChild(view)
+ }catch(e){
+  $('title').textContent='载入没有完成';$('bar').hidden=true;$('options').hidden=false
+  $('primary').hidden=false;$('primary').textContent='重新载入'
+  $('status').textContent=!apk&&!window.DecompressionStream?'请更新浏览器或系统后再打开。':'请检查网络后再试一次。'
+  $('primary').onclick=()=>launch(apk);busy=false
+ }
+}
+$('primary').onclick=()=>ios?copy():launch(true)
+$('copy').onclick=copy
+$('browser').onclick=()=>launch(false)
+$('gate').onsubmit=e=>{e.preventDefault();auth($('gate').querySelector('input').value.trim().split('#').pop())}
+auth(location.hash.slice(1)||resume()).catch(()=>gate('请在系统浏览器中重新打开。'))
+})()
+</script></body></html>
